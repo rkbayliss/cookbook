@@ -112,7 +112,9 @@ from the file name. A photo wrapped in a link, `[![...](...)](https://...)`, ope
 `pantry.md` (The Paseman Bayliss Pantry) and `make-your-own.md` (Make Your Own Cookbook) work
 the same way: each `## ` heading is a section, and an empty one is hidden. On the pantry page,
 every bullet is one item, written `- **Name** a few words about it` (no dash or colon after the
-bold name); sections are free, e.g. `## Always in the pantry`, `## Equipment we love`. These
+bold name); sections are free, e.g. `## Always in the pantry`, `## Equipment we love`. An
+item can also start with a photo and have its name as a link (used for equipment):
+`- ![Alt](images/pantry_<description>.jpg) **[Name](https://...)** a few words`. These
 pages and About each have an Edit button that opens the file on GitHub.
 
 **Section forewords** live in `forewords/`, one file per section, e.g. `forewords/magnificent-cakes.md`

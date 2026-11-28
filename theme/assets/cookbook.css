@@ -323,6 +323,11 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 }
 .pantry .about-section li { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); color: var(--ink-soft); font-style: italic; }
 .pantry .about-section li strong { display: block; font-style: normal; font-weight: 600; color: var(--ink); }
+/* An item can start with a photo, and its name can be a link (for equipment) */
+.pantry .about-section li img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; margin: 0.2rem 0 0.55rem; }
+.pantry .about-section li strong a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
+.pantry .about-section li strong a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.pantry .about-section li strong a::after { content: " ↗"; font-size: 0.8em; color: var(--ink-faint); }
 /* Photos on the About-style pages: a picture on a line of its own */
 .page-photo { margin: 0.4rem 0 1.6rem; text-align: center; }
 .page-photo img { display: block; margin: 0 auto; max-width: 100%; max-height: 34rem; width: auto; border-radius: 2px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
@@ -331,7 +336,7 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .about-section h3 { font-weight: 400; font-style: italic; font-size: 1.5em; text-align: center; margin: 0.4rem 0 1.2rem; }
 .about-section p:last-child:not(:first-child) { text-align: right; font-style: italic; color: var(--ink-soft); }
 /* A section foreword is ordinary paragraphs, no sign-off line */
-.foreword .about-section p:last-child:not(:first-child) { text-align: inherit; font-style: inherit; color: inherit; }
+.foreword .about-section p:last-child:not(:first-child), .pantry .about-section p:last-child:not(:first-child) { text-align: inherit; font-style: inherit; color: inherit; }
 
 /* The original description from the 2012 book, set like a note tucked into the new one:
    an older, slightly darker slip of paper with a fine border and its page reference. */
