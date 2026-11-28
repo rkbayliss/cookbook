@@ -1,0 +1,166 @@
+---
+layout: base.njk
+permalink: /design/
+title: Design Guide
+bodyClass: page-design
+eleventyExcludeFromCollections: true
+---
+{#- The design guide: the cookbook's page layouts and components, shown with the site's real
+    styles (cookbook.css), so it stays true as the design changes. Update it when you add a
+    layout or component. -#}
+<nav class="recipe-nav" aria-label="Back">
+  <a href="/" class="back">← The cookbook</a>
+</nav>
+
+<article class="design">
+  <header class="recipe-header">
+    <p class="recipe-kicker">How the cookbook is put together</p>
+    <h1 class="recipe-title">Design Guide</h1>
+  </header>
+
+  <section class="design-section">
+    <h2 class="story-label">The idea</h2>
+    <p>The site should feel like an old family cookbook that is still being written in: warm paper, dark ink, one typeface, gold hairlines, and a little oxblood for numerals and flourishes. Everything is made to be read in the kitchen, on a phone, and on paper; every page also prints, and the whole book is a PDF.</p>
+    <ul class="design-rules">
+      <li><strong>One typeface.</strong> EB Garamond for everything; emphasis comes from italic, small capitals and size, never a second font.</li>
+      <li><strong>Words first.</strong> Text sits in a narrow column (the <em>measure</em>) so it reads like a book page.</li>
+      <li><strong>Photos are kept whole.</strong> The main photo and cards are never cropped; family photos are history.</li>
+      <li><strong>Quiet controls.</strong> Links are small capitals over hairlines and buttons are outlined; only the one main action on a page is filled.</li>
+      <li><strong>Voices are signed.</strong> Every description says who wrote it (“From Bill”, “From Katherine”).</li>
+    </ul>
+  </section>
+
+  <section class="design-section">
+    <h2 class="story-label">Colors</h2>
+    <p>Each color has a light and a dark version; the site follows the reader's phone or computer setting.</p>
+    <div class="design-swatches">
+      <div><span style="background: var(--paper)"></span><b>Paper</b> page background</div>
+      <div><span style="background: var(--paper-deep)"></span><b>Deep paper</b> notes, the current step</div>
+      <div><span style="background: var(--ink)"></span><b>Ink</b> text</div>
+      <div><span style="background: var(--ink-soft)"></span><b>Soft ink</b> descriptions, captions</div>
+      <div><span style="background: var(--ink-faint)"></span><b>Faint ink</b> credits, hints</div>
+      <div><span style="background: var(--accent)"></span><b>Oxblood</b> numerals, labels, links on hover</div>
+      <div><span style="background: var(--rule)"></span><b>Old gold</b> hairlines and underlines</div>
+      <div><span style="background: var(--check)"></span><b>Check</b> crossed-off ingredients</div>
+    </div>
+  </section>
+
+  <section class="design-section">
+    <h2 class="story-label">Type</h2>
+    <div class="design-type">
+      <p class="title-main" style="font-size: 2.4rem; margin: 0">The Paseman Bayliss Family Cookbook</p>
+      <p class="design-note">Title: large, regular weight</p>
+      <p class="recipe-title" style="font-size: 1.9rem; margin: 0.6rem 0 0">Mom’s Egg Pancakes</p>
+      <p class="design-note">Recipe title</p>
+      <p class="story-label" style="margin: 0.8rem 0 0">From Bill</p>
+      <p class="design-note">Label: small capitals, oxblood, wide letter-spacing, over a gold hairline</p>
+      <p style="margin: 0.8rem 0 0">Body text sets at about 18–21px with old-style numerals: 1957, ½ cup, 350°F.</p>
+      <p class="design-note">Fractions written 1/2 in a recipe file become ½ by themselves</p>
+      <p style="margin: 0.8rem 0 0; font-style: italic; color: var(--ink-soft)">Descriptions and captions are italic, in soft ink.</p>
+    </div>
+    <p>Two widths: the <strong>measure</strong> (36rem, about 65 characters) for reading, and the <strong>wide</strong> column (58rem) for the recipe's two-column body and the home page.</p>
+  </section>
+
+  <section class="design-section">
+    <h2 class="story-label">Page layouts</h2>
+    <p>Every page is built from one of five layouts. All of them sit inside the same frame: the cookbook's name at the top and the colophon (⁂) at the bottom.</p>
+    <table class="design-table">
+      <thead><tr><th>Layout</th><th>Used for</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><b>Home</b><br><code>theme/pages/index.njk</code></td><td>The front page</td><td>Introduces the book (title facing the wedding photo), helps you find a recipe (search, kitchen filter), and lists every recipe as a table of contents: The Recipe Box by section, then The Archive. Also links the text pages, the PDFs, and choosing recipes to print.</td></tr>
+        <tr><td><b>Recipe</b><br><code>_includes/recipe.njk</code></td><td>Every file in <code>recipes/</code></td><td>Lets you cook from it: who it's from, the dish photo, the signed descriptions and original card, ingredients to cross off, steps to follow, notes from past times, and a Gallery of memories. Tools to keep the screen on, print, and edit.</td></tr>
+        <tr><td><b>Text page</b><br><code>_includes/about.njk</code></td><td>About, The Pantry, Make Your Own Cookbook, section forewords</td><td>For writing that isn't a recipe. Each <code>##</code> heading is a labelled section; empty ones are hidden. Photos on a line of their own become captioned pictures. Forewords also list their section's recipes; the pantry shows items in two columns.</td></tr>
+        <tr><td><b>Book</b><br><code>theme/pages/book.njk</code></td><td>The PDFs and “Choose recipes to print”</td><td>The printed book: cover, contents with page numbers, each kitchen's finished recipes by section, then The Archive. Drafts are left out.</td></tr>
+        <tr><td><b>Frame</b><br><code>_includes/base.njk</code></td><td>Around every page above (except the book)</td><td>The masthead linking home, and the colophon with the PDF, GitHub and this guide.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="design-section">
+    <h2 class="story-label">Components</h2>
+    <p>The pieces the layouts are made of, shown with the site's real styles.</p>
+
+    <h3 class="design-h">Navigation</h3>
+    <div class="design-specimen">
+      <nav class="home-nav" style="justify-content: center; padding: 0"><a href="#">About the cookbook</a><span class="home-nav-dot">·</span><a href="#">The Paseman Bayliss Pantry</a></nav>
+      <div class="kitchens"><button type="button" class="kitchen-link is-on">All kitchens</button><button type="button" class="kitchen-link">RKBayliss</button><button type="button" class="kitchen-link">Bayliss</button></div>
+      <p style="text-align: center; margin: 1rem 0 0"><button type="button" class="tool">Keep screen on</button> <button type="button" class="tool">Print</button> <button type="button" class="tool">Edit</button> <button type="button" class="tool tool-strong">Print selected</button></p>
+    </div>
+    <p class="design-note"><b>Header links</b> (home page, small capitals, dots between) · <b>Kitchen filter</b> (words, the chosen one underlined in oxblood) · <b>Tools</b> (outlined pills; the one main action is filled).</p>
+
+    <h3 class="design-h">Contents</h3>
+    <div class="design-specimen contents">
+      <section class="chapter">
+        <h3 class="chapter-title"><span class="chapter-number">VI</span> <a class="chapter-link" href="/section/magnificent-cakes/">Magnificent Cakes</a></h3>
+        <ol class="chapter-list">
+          <li class="entry"><a href="#" class="entry-link"><span class="entry-title">Berries and Cream Cake <em class="entry-draft">in progress</em></span><span class="entry-leader"></span><span class="entry-credit">Katherine<span class="entry-family"> · RKBayliss</span></span></a></li>
+          <li class="entry"><a href="#" class="entry-link"><span class="entry-title">Hilda’s Spice Cake</span><span class="entry-leader"></span><span class="entry-credit">Hilda<span class="entry-family"> · Paseman</span></span></a></li>
+        </ol>
+      </section>
+    </div>
+    <p class="design-note"><b>Chapter title</b>: an oxblood roman numeral; underlined when the section has a foreword. <b>Contents line</b>: title, dotted leader, who it's from and the kitchen, like a printed index. Drafts say <em>in progress</em>.</p>
+
+    <h3 class="design-h">Recipe header</h3>
+    <div class="design-specimen">
+      <header class="recipe-header" style="margin: 0 auto">
+        <p class="recipe-kicker">Desserts · Paseman kitchen</p>
+        <p class="recipe-title" style="margin: 0">Hilda’s Spice Cake</p>
+        <p class="recipe-credit">from Hilda</p>
+        <dl class="recipe-facts"><div><dt>Serves</dt><dd>8</dd></div><div><dt>Time</dt><dd>1 hour</dd></div></dl>
+        <p class="draft-note">A recipe still being written down</p>
+      </header>
+    </div>
+    <p class="design-note">Section and kitchen, title, who it's from, serves and time, and a note while it's a draft.</p>
+
+    <h3 class="design-h">Descriptions and the original card</h3>
+    <div class="design-specimen recipe">
+      <div class="recipe-stories has-two" style="margin-bottom: 0">
+        <div class="recipe-story"><p class="story-label">From Katherine</p><p>Our own words: what the dish means to us, when we make it, and who we make it for.</p></div>
+        <div class="recipe-story book-note"><p class="story-label">From Bill</p><p>The original description, in its writer's own words, tucked in like a note from the old book.</p><p class="book-note-source">Paseman Family Cookbook (2012), page 79</p></div>
+      </div>
+    </div>
+    <p class="design-note"><b>Signed description</b> (<code>## From Katherine</code>) · <b>Book note</b>: the original writer's words, on deeper paper with a strip of tape and the source underneath. A photo named <code>_card</code> is pinned beside them the same way, never cropped, tap to read.</p>
+
+    <h3 class="design-h">Ingredients, steps and notes</h3>
+    <div class="design-specimen recipe">
+      <div class="recipe-body" style="margin-top: 0">
+        <section class="recipe-ingredients"><h2>Ingredients &amp; Equipment</h2>
+          <ul><li>Stock pot</li><li class="is-done">2 cups heavy whipping cream</li><li>2/3 cup granulated sugar</li></ul>
+        </section>
+        <section class="recipe-method"><h2>Preparation</h2>
+          <ol><li><strong>Boil:</strong> Heat the cream and sugar, stirring to dissolve the sugar.</li><li class="is-current"><strong>Add lemon:</strong> Remove the pan from the heat and stir in the lemon juice.</li></ol>
+        </section>
+      </div>
+      <section class="recipe-notes" style="margin-top: 1.4rem"><h2>Notes</h2><ul><li><strong>Thanksgiving 2026:</strong> A dated note about one particular time, added at the end.</li></ul></section>
+    </div>
+    <p class="design-note"><b>Ingredients</b> are a checklist: tap one to cross it off. <b>Steps</b> are numbered in oxblood with a bold lead-in; tap one to mark where you are. Step photos sit at the end of their step. <b>Notes</b> carry a ❧ and are the dish's history, newest last.</p>
+
+    <h3 class="design-h">Gallery</h3>
+    <div class="design-specimen recipe">
+      <section class="recipe-gallery-section" style="margin-top: 0"><h2>Gallery</h2>
+        <div class="recipe-gallery">
+          <figure class="gallery-photo"><img src="/images/lemon-posset_2023-fruit-birthday-800.jpg" alt="Katherine and her sister at the table"><figcaption><span class="gallery-caption">2023 · Fruit birthday</span><p>Words written under a photo show here.</p></figcaption></figure>
+          <div class="gallery-note"><p>A memory or a bit of context with no photo becomes a small card of its own.</p></div>
+        </div>
+      </section>
+    </div>
+    <p class="design-note">After the Notes: sentimental and contextual photos and words, in two columns like a scrapbook page. Photos are uncropped and tap to enlarge; captions come from the file name.</p>
+
+    <h3 class="design-h">Text page pieces</h3>
+    <div class="design-specimen">
+      <div class="about pantry" style="max-width: none">
+        <section class="about-section" style="margin: 0">
+          <h2 class="story-label">Always in the pantry</h2>
+          <ul><li><strong>Yellow onions</strong> the foundation of all great things</li><li><strong>Canned tomatoes</strong> great for shakshuka, pasta, chili</li></ul>
+        </section>
+      </div>
+      <figure class="page-photo" style="margin-top: 1.4rem"><img src="/images/about_waltraud-paseman-800.jpg" alt="Waltraud Paseman" style="max-height: 16rem"><figcaption>Waltraud Paseman, Bill's mother</figcaption></figure>
+    </div>
+    <p class="design-note"><b>Pantry item</b>: name in bold, a few words in italic; equipment can add a photo and a link. <b>Page photo</b>: a photo on a line of its own, centred and captioned.</p>
+  </section>
+
+  <section class="design-section">
+    <h2 class="story-label">Where the rules are written</h2>
+    <p>How to write a recipe (front matter, sections, photos, notes) is in <code>CLAUDE.md</code> and <code>recipes/_template.md</code>. The styles are in <code>theme/assets/cookbook.css</code> (and <code>book.css</code> for print). When a new layout or component is added, add it here too.</p>
+  </section>
+</article>

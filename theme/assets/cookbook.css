@@ -312,7 +312,7 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .about { max-width: var(--measure); margin: 0 auto; }
 .about-section { margin: 0 0 2.6rem; }
 .about-section p { margin: 0 0 0.9em; text-wrap: pretty; }
-.about .story-label {
+.about .story-label, .design .story-label {
   font-weight: 400; font-style: normal; font-variant-caps: all-small-caps; letter-spacing: 0.14em; color: var(--accent);
   font-size: 0.9em; margin: 0 0 0.8rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule);
 }
@@ -374,6 +374,29 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .home-nav a:hover { border-bottom-color: var(--accent); }
 @media (max-width: 40rem) { .home-nav { justify-content: center; } .home-nav-dot { display: none; } }
 @media print { .home-nav { display: none; } }
+
+/* ---------- Design guide (/design/) ---------- */
+.design { max-width: var(--measure); margin: 0 auto; }
+.design-section { margin: 0 0 2.8rem; }
+.design-section > p { text-wrap: pretty; }
+.design-rules { padding-left: 1.1rem; }
+.design-rules li { margin: 0 0 0.4rem; }
+.design-h { font-weight: 400; font-style: italic; font-size: 1.2em; margin: 2rem 0 0.6rem; }
+.design-note { font-size: 0.88em; color: var(--ink-faint); margin: 0.3rem 0 0; }
+.design-specimen { border: 1px dashed var(--rule); border-radius: 3px; padding: 1.3rem; margin: 0.4rem 0 0.5rem; }
+.design-specimen.contents { max-width: none; }
+.design-specimen .recipe-body { display: grid; grid-template-columns: 1fr 1.4fr; gap: 1.6rem; }
+@media (max-width: 40rem) { .design-specimen .recipe-body { grid-template-columns: 1fr; } }
+.design-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.8rem 1.2rem; font-size: 0.88em; color: var(--ink-soft); }
+.design-swatches span { display: block; height: 2.6rem; border-radius: 3px; border: 1px solid var(--rule); margin-bottom: 0.3rem; }
+.design-swatches b { display: block; color: var(--ink); font-weight: 600; }
+.design-type { border-left: 2px solid var(--rule); padding-left: 1rem; }
+.design-table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+.design-table th { text-align: left; font-weight: 400; font-variant-caps: all-small-caps; letter-spacing: 0.1em; color: var(--accent); border-bottom: 1px solid var(--rule); padding: 0.3rem 0.5rem 0.3rem 0; }
+.design-table td { vertical-align: top; border-bottom: 1px solid var(--rule); padding: 0.6rem 0.6rem 0.6rem 0; text-wrap: pretty; }
+.design-table td:first-child { width: 9.5rem; }
+.design code, .design-note code { font-size: 0.82em; }
+@media (max-width: 40rem) { .design-table, .design-table tbody, .design-table tr, .design-table td { display: block; width: auto !important; } .design-table thead { display: none; } .design-table td { border: 0; padding: 0.2rem 0; } .design-table tr { border-bottom: 1px solid var(--rule); padding: 0.6rem 0; } }
 
 /* ---------- Home: frontispiece ---------- */
 .frontispiece {

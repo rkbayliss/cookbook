@@ -153,6 +153,12 @@ The site is **public**. Photos must never carry location (GPS) data.
   anything pushed to GitHub stays in its history, so tidy photos **before** committing.
 - To show a photo inside the method or notes: `![Caption](images/<file>.jpg)`.
 
+## Design guide
+
+`theme/pages/design.njk` (`/design/`, linked in the footer) describes the page layouts and
+components, with live examples using the real styles. When you add or change a layout or
+component, update it too.
+
 ## Building and checking
 
 ```
