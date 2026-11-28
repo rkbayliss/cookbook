@@ -5,7 +5,8 @@
 //   npm run add-photo -- <file> <recipe> <description>
 //        e.g. npm run add-photo -- ~/Desktop/IMG_2231.HEIC brined-sous-vide-turkey 2026-carved
 //        Saves recipes/images/brined-sous-vide-turkey_2026-carved.jpg and adds it to the
-//        recipe's `photos:` list.
+//        recipe's `photos:` list. <recipe> can also be about, pantry, make-your-own or a
+//        section foreword (e.g. magnificent-cakes); place the photo in the page's text yourself.
 //
 // "Tidy" means: convert to JPEG (including iPhone HEIC), turn upright, shrink to at most
 // 2400px on the long side, and remove ALL metadata, including GPS location. The site is
@@ -58,6 +59,10 @@ function recipeFile(slug) {
     const f = path.join("recipes", fam.name, `${slug}.md`);
     if (fs.existsSync(f)) return f;
   }
+  // The other pages that can show photos: about, pantry, make-your-own, and section forewords.
+  for (const f of [`${slug}.md`, path.join("forewords", `${slug}.md`)]) {
+    if (/^[a-z0-9-]+$/.test(slug) && fs.existsSync(f) && /^layout: about\.njk$/m.test(fs.readFileSync(f, "utf8"))) return f;
+  }
   return null;
 }
 
@@ -84,7 +89,7 @@ if (cmd === "add") {
   }
   const recipe = recipeFile(slug);
   if (!recipe) {
-    console.error(`No recipe named "${slug}". Use the recipe's file name without .md, e.g. brined-sous-vide-turkey`);
+    console.error(`No recipe or page named "${slug}". Use the file name without .md, e.g. brined-sous-vide-turkey or about`);
     process.exit(1);
   }
   const desc = descWords.join("-") || String(Date.now());

@@ -66,14 +66,26 @@ export function splitSections(html) {
 }
 
 // The About page: one { heading, body } per "## " section that has something in it.
+// A photo on a line of its own (optionally a link) becomes a captioned picture; the caption is
+// the Markdown title, ![Alt](images/about_x.jpg "Caption"), or else comes from the file name.
 export function aboutSections(html) {
   return String(html)
     .split(/(?=<h2[\s>])/)
     .map((chunk) => {
       const m = chunk.match(/^<h2[^>]*>([\s\S]*?)<\/h2>\s*/);
-      return m ? { heading: m[1], body: chunk.slice(m[0].length) } : null;
+      return m ? { heading: m[1], body: pageFigures(chunk.slice(m[0].length)) } : null;
     })
-    .filter((s) => s && s.body.replace(/<!--[\s\S]*?-->|<[^>]+>|\s/g, ""));
+    .filter((s) => s && s.body.replace(/<!--[\s\S]*?-->|<(?!img)[^>]+>|\s/g, ""));
+}
+
+function pageFigures(html) {
+  return html.replace(/<p>\s*((?:<a\b[^>]*>\s*)?<img\b[^>]*>(?:\s*<\/a>)?)\s*<\/p>/g, (_, inner) => {
+    const img = inner.match(/<img\b[^>]*>/)[0];
+    const title = (img.match(/\stitle="([^"]*)"/) || [])[1];
+    const src = (img.match(/\ssrc="([^"]*)"/) || [])[1] || "";
+    const cap = title ?? photoCaption(src);
+    return `<figure class="page-photo">${inner.replace(/\stitle="[^"]*"/, "")}${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`;
+  });
 }
 
 // recipe-slug_2006-sabrina-age-14.jpg -> "2006 · Sabrina age 14"

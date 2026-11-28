@@ -98,7 +98,16 @@ scripts/                photos.js (photo tidying), build-images.js, build-pdf.js
 `about.md` is the "About the cookbook" page, linked from the top of the home page. It has a
 `## From Katherine` section (Katherine's own words; only write what she gives you) and a
 `## From the 2012 Paseman Family Cookbook` section (Bill's original introduction, copied
-exactly). An empty section is hidden.
+exactly). An empty section is hidden. It has a photo of Bill's mother, Waltraud, at the top of
+Bill's introduction, and a `## The Original 2012 Cookbook` section with the 2012 cover linked to
+the PDF.
+
+**Photos on About-style pages** (about, pantry, make-your-own, forewords): add them with
+`npm run add-photo -- <file> about <description>` (or `pantry`, `make-your-own`, a foreword's
+file name). That saves `recipes/images/about_<description>.jpg` and lists it in the page's
+`photos:`; then place it in the text on a line of its own as
+`![Alt text](images/about_<description>.jpg "Caption")`. Without a caption in quotes, it comes
+from the file name. A photo wrapped in a link, `[![...](...)](https://...)`, opens the link.
 
 `pantry.md` (The Paseman Bayliss Pantry) and `make-your-own.md` (Make Your Own Cookbook) work
 the same way: each `## ` heading is a section, and an empty one is hidden. On the pantry page,
