@@ -11,13 +11,16 @@ photos: []
 What we always try to keep on hand, and the kitchen equipment we love.
 
 Each "## " heading is a section; an empty section isn't shown. Add or rename sections freely.
-Each item is one bullet: the name in bold, then a few words about it (optional), e.g.
+Each item is one bullet with its name in bold. Items with nothing written after the name are
+gathered into one line at the top of the section (a quick list of the staples); items with a few
+words after the name are shown below it, one per line, like a glossary:
 
-- **Maldon salt** for finishing everything
+- **Cumin**
+- **Yellow onions** the foundation of all great things
 
-Don't put a dash or colon after the bold name; it's shown on its own line already.
+Don't put a dash or colon after the bold name; the page adds the full stop.
 
-Equipment can also have a link and a photo: the photo first, then the name as a link, e.g.
+Equipment can also have a photo and a link: the photo first, then the name as a link, e.g.
 
 - ![Our peeler](images/pantry_peeler.jpg) **[A great peeler](https://example.com/peeler)** the one we use every day
 -->

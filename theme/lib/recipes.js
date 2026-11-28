@@ -90,6 +90,31 @@ export function aboutSections(html) {
     .filter((s) => s && s.body.replace(/<!--[\s\S]*?-->|<(?!img)[^>]+>|\s/g, ""));
 }
 
+// The pantry page: each list becomes a line of plain staples (items with nothing written about
+// them) followed by entries, glossary style, for the items that have a note:
+//   - **Cumin**                         -> the staples line
+//   - **Yellow onions** the foundation  -> "Yellow onions. The foundation..."
+//   - ![Alt](images/pantry_x.jpg) **[Peeler](https://...)** note  -> an entry with a photo
+export function pantryItems(html) {
+  return String(html).replace(/<ul>\s*([\s\S]*?)\s*<\/ul>/g, (_, list) => {
+    const staples = [], entries = [];
+    for (const m of list.matchAll(/<li>([\s\S]*?)<\/li>/g)) {
+      let li = m[1].trim();
+      const img = (li.match(/^<img\b[^>]*>/) || [""])[0];
+      li = li.slice(img.length).trim();
+      const name = li.match(/^<strong>([\s\S]*?)<\/strong>/);
+      let rest = name ? li.slice(name[0].length).trim() : li;
+      if (name && !img && !rest.replace(/<[^>]+>|\s/g, "")) { staples.push(name[1]); continue; }
+      rest = rest.replace(/^((?:<[^>]+>)*)([a-z])/, (_, tags, c) => tags + c.toUpperCase());
+      const stop = /<\/a>$/.test(name?.[1] || "") || /[.!?:]$/.test((name?.[1] || "").replace(/<[^>]+>/g, "")) ? "" : ".";
+      const label = name ? `<strong>${name[1]}${stop}</strong> ` : "";
+      entries.push(`<div class="pantry-entry${img ? " has-photo" : ""}">${img}<p>${label}${rest}</p></div>`);
+    }
+    return (staples.length ? `<p class="pantry-staples">${staples.map((x) => `<span>${x}</span>`).join(" ")}</p>` : "")
+      + (entries.length ? `<div class="pantry-entries">${entries.join("")}</div>` : "");
+  });
+}
+
 function pageFigures(html) {
   return html.replace(/<p>\s*((?:<a\b[^>]*>\s*)?<img\b[^>]*>(?:\s*<\/a>)?)\s*<\/p>/g, (_, inner) => {
     const img = inner.match(/<img\b[^>]*>/)[0];

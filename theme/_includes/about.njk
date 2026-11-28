@@ -22,7 +22,7 @@ bodyClass: page-about
   {%- for s in sections %}
   <section class="about-section" id="{{ s.heading | striptags | slugify }}">
     <h2 class="story-label">{{ s.heading | safe }}</h2>
-    {{ s.body | safe }}
+    {{ ((s.body | pantryItems) if articleClass == "pantry" else s.body) | safe }}
   </section>
   {%- else %}
   <p class="about-empty">Coming soon.</p>

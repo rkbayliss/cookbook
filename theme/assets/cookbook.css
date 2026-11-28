@@ -316,18 +316,20 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
   font-weight: 400; font-style: normal; font-variant-caps: all-small-caps; letter-spacing: 0.14em; color: var(--accent);
   font-size: 0.9em; margin: 0 0 0.8rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule);
 }
-/* Pantry: each "- **Name** a few words about it" bullet is one item, in two columns */
-.pantry .about-section ul {
-  list-style: none; padding: 0; margin: 0 0 0.9em;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0 2rem;
-}
-.pantry .about-section li { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); color: var(--ink-soft); font-style: italic; }
-.pantry .about-section li strong { display: block; font-style: normal; font-weight: 600; color: var(--ink); }
-/* An item can start with a photo, and its name can be a link (for equipment) */
-.pantry .about-section li img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; margin: 0.2rem 0 0.55rem; }
-.pantry .about-section li strong a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
-.pantry .about-section li strong a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-.pantry .about-section li strong a::after { content: " ↗"; font-size: 0.8em; color: var(--ink-faint); }
+/* Pantry: a line of plain staples, then glossary-style entries for items with something to say */
+.pantry-staples { margin: 0 0 1.3rem; line-height: 1.75; text-wrap: pretty; }
+.pantry-staples span { white-space: nowrap; }
+.pantry-staples span:not(:last-child)::after { content: " ·"; color: var(--accent); }
+.pantry-entries { display: grid; gap: 1rem; }
+.pantry-entry { color: var(--ink-soft); }
+.pantry-entry p { margin: 0; text-wrap: pretty; }
+.pantry-entry strong { font-weight: 600; color: var(--ink); }
+.pantry-entry strong a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
+.pantry-entry strong a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.pantry-entry strong a::after { content: " ↗"; font-size: 0.8em; color: var(--ink-faint); }
+.pantry-entry.has-photo { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; align-items: start; }
+.pantry-entry.has-photo img { width: 7rem; aspect-ratio: 1; object-fit: cover; border-radius: 2px; }
+@media print { .pantry-entry { break-inside: avoid; } }
 /* Photos on the About-style pages: a picture on a line of its own */
 .page-photo { margin: 0.4rem 0 1.6rem; text-align: center; }
 .page-photo img { display: block; margin: 0 auto; max-width: 100%; max-height: 34rem; width: auto; border-radius: 2px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
