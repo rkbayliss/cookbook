@@ -30,11 +30,13 @@
   {%- set storyCount = parts.stories.length + (1 if hasOriginal else 0) + ph.cards.length %}
   {%- if storyCount %}
   <div class="recipe-stories{% if storyCount > 1 %} has-two{% endif %}{% if storyCount > 2 %} has-more{% endif %}">
-    {#- Rod and Katherine's words first (left), the original second (right). -#}
+    {#- The "## From <name>" descriptions in the order written (a quoted one is set as a
+        tucked-in note), then the original from the old book. -#}
     {%- for st in parts.stories %}
-    <div class="recipe-story">
+    <div class="recipe-story{% if st.note %} book-note{% endif %}">
       <p class="story-label">{{ st.label | safe }}</p>
       {{ st.body | safe }}
+      {%- if st.source %}<p class="book-note-source">{{ st.source | safe }}</p>{% endif %}
     </div>
     {%- endfor %}
     {%- if hasOriginal %}

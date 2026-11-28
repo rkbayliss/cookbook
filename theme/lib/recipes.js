@@ -56,13 +56,25 @@ export function splitSections(html) {
     else if (key === "gallery") out.gallery = body;
     // "## From Rod and Katherine", "## From Katherine", ... : a signed description
     else if (key.startsWith("from ")) {
-      if (body.replace(/<[^>]+>|\s/g, "")) out.stories.push({ label: heading, body });
+      if (body.replace(/<[^>]+>|\s/g, "")) out.stories.push(story(heading, body));
     }
     else out.other.push({ heading, body });
   }
   // A recipe whose Notes section is still just an empty "- " bullet shows no Notes.
   if (!out.notes.replace(/<[^>]+>|\s/g, "")) out.notes = "";
   return out;
+}
+
+// A "## From <name>" description. Written as a quote (every line starting with ">"), it is set
+// like a note tucked into the book (the old style); a last line starting with "—" becomes the
+// small source line under it. Otherwise it is a plain signed description (the new style).
+function story(label, body) {
+  const q = body.trim().match(/^<blockquote>\s*([\s\S]*?)\s*<\/blockquote>$/);
+  if (!q) return { label, body, note: false, source: "" };
+  let inner = q[1], source = "";
+  const last = inner.match(/<p>\s*[—–-]{1,2}\s*([\s\S]*?)<\/p>\s*$/);
+  if (last) { source = last[1].trim(); inner = inner.slice(0, last.index).trim(); }
+  return { label, body: inner, note: true, source };
 }
 
 // The About page: one { heading, body } per "## " section that has something in it.

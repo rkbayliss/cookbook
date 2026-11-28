@@ -11,6 +11,9 @@ archive: false         # true = The Archive: family history, not everyday or hol
 story_by:              # who wrote an original description, e.g. Bill. If there is one, it goes as a paragraph right after this front matter, above "## From Katherine"
 photos: []             # e.g. [recipe-file-name_2026-carved.jpg]; first one is the main photo. See CLAUDE.md
 # Replace every lorem ipsum below. "## From Katherine" can be "## From Rod" or "## From Rod and Katherine".
+# Add as many "## From <name>" descriptions as you like (e.g. "## From Marguerite"). Written plainly
+# they get the new style; written as a quote (every line starting with ">") they look like a note
+# tucked into the book, and a last quoted line starting with "—" becomes the small source line.
 # Ingredients: equipment first, then ingredients. Preparation: numbered steps, each with a bold lead-in.
 # Gallery: sentimental or contextual photos and words. Each paragraph is one item: a photo line
 # (add it with npm run add-photo first), optionally with words on the line right under it, or

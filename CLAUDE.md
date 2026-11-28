@@ -71,6 +71,12 @@ scripts/                photos.js (photo tidying), build-images.js, build-pdf.js
      is speaking ("I"), rename the heading to `## From Katherine` or `## From Rod`; any
      `## From <name>` heading before Ingredients is shown as a signed description. Write
      only what they tell you, in their words; don't invent memories.
+     A recipe can have any number of these, from anyone (e.g. `## From Marguerite` for words
+     from Katherine's mom that weren't in the 2012 book), shown in the order written, then the
+     original description. Each picks its look: written plainly, the new signed style; written
+     as a Markdown quote (every line starting with `>`), the old style, set like a note tucked
+     into the book. In a quoted one, a last line starting with `—` (e.g.
+     `> — told to Katherine, Thanksgiving 2026`) becomes the small source line under it.
   3. `## Ingredients` (a heading that starts with "Ingredients", like
      `## Ingredients & Equipment`, also works): a `- ` bullet list. Sub-groups get a bold line of their own,
      e.g. `**For the brine**`, followed by their bullets.
