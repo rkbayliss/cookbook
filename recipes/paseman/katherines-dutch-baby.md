@@ -9,7 +9,7 @@ time:
 status: done
 source: "Paseman Family Cookbook (2012), page 9"
 story_by: Bill
-photos: []
+photos: [katherines-dutch-baby_book-2012.jpg]
 ---
 
 Kat would always order this at the local pancake house, and it was very expensive. So one day we tried to make it ourselves. It was pretty easy and gave a very good results.

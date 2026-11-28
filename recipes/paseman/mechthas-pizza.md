@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 37"
 story_by: Bill
-photos: []
+photos: [mechthas-pizza_book-2012.jpg]
 ---
 
 Mechtha occasionally made this when I visited.

@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 52"
 story_by: Bill
-photos: []
+photos: [ragu-tucci_book-2012.jpg]
 ---
 
 This is the Ragu used in Timpano Alla "Big Night" (Pictured below).

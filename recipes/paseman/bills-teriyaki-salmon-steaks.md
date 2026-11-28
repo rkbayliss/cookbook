@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 31"
 story_by: Bill
-photos: []
+photos: [bills-teriyaki-salmon-steaks_book-2012.jpg]
 ---
 
 This is a very simple recipe which I use whenever there is a lot of salmon in the market.

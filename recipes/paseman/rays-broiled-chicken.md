@@ -9,7 +9,7 @@ time:
 status: done
 source: "Paseman Family Cookbook (2012), page 25"
 story_by: Bill
-photos: []
+photos: [rays-broiled-chicken_book-2012.jpg]
 ---
 
 This is Ray's Favorite everyday dish.

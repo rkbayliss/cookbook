@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 53"
 story_by: Bill
-photos: []
+photos: [polpette-meatballs_book-2012.jpg]
 ---
 
 This are the Meatballs used in Timpano Alla "Big Night" (Pictured in the bowl below along with all the other Timpano ingredients).

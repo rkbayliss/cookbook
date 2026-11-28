@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 39"
 story_by: Bill
-photos: []
+photos: [eberhard-and-dagmars-roast-chicken_book-2012.jpg]
 ---
 
 I have always been able to count on Eberhard and Dagmar's hospitality whenever I am in Berlin. They often cook this chicken recipe.

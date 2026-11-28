@@ -9,7 +9,7 @@ time:
 status: done
 source: "Paseman Family Cookbook (2012), page 60"
 story_by: Bill
-photos: []
+photos: [waltrauds-green-beans-and-bacon_book-2012.jpg]
 ---
 
 This Dish is incredibly simple, and is one of Katherine's favorites. The recipe comes from Grandma Paseman (Waltroud).  The picture is from our 2006 Thanksgiving table.

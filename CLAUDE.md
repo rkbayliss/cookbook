@@ -129,7 +129,9 @@ The site is **public**. Photos must never carry location (GPS) data.
       page; the rest go in the Gallery after the Notes (people, moments, the table). Photos
       written into the `## Gallery` section are never the dish photo, and can have words
       under them there.
-    - `book-2012`: a photo from the 2012 Paseman cookbook (shown in the Gallery).
+    - `book-2012`: the photo a recipe had in the 2012 Paseman cookbook, captioned "From the
+      2012 family cookbook". It's the recipe's main photo unless a newer one was added first,
+      in which case it's in the Gallery.
   - Every photo must be listed in the recipe's `photos:`; `add-photo` does that for you.
 - To add a photo, **always** use the script. It converts (including iPhone HEIC), turns the
   photo upright, shrinks it to at most 2400px, strips all metadata including GPS, names it,

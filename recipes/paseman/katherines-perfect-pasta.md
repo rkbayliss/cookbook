@@ -10,7 +10,7 @@ status: done
 archive: true
 source: "Paseman Family Cookbook (2012), page 32"
 story_by: Bill
-photos: []
+photos: [katherines-perfect-pasta_book-2012.jpg]
 ---
 
 This is the first recipe that Katherine wanted to make after she got her first Cookbook "Children's Quick and Easy Cookbook". It is actually a bit more time consuming than the spaghetti recipe, but she really enjoys the crunchy pasta.
