@@ -6,10 +6,7 @@ title: About the Cookbook
 jump:
   label: "Jump to Bill's introduction"
   to: "From the 2012 Paseman Family Cookbook"
-# A link to the original 2012 edition, shown under the title.
-edition:
-  label: "Read the original 2012 Paseman Family Cookbook (PDF)"
-  url: "https://paseman.com/Family/Cookbooks/20120101PasemanCookbook.pdf"
+
 # Photos on this page (add with: npm run add-photo -- <file> about <description>), placed in the
 # text below as ![Alt](images/<file>.jpg "Caption") on a line of their own.
 photos: [about_waltraud-paseman.jpg, about_2012-cover.jpg]
