@@ -13,6 +13,7 @@ photos: []
 ---
 
 ## From Katherine
+After Rod and I got married, we had so much alcohol left over, specifically multiple handles of cognac. Intent on not letting it go to waste, I tried many recipes with alcohol in them. On our one month anniversary, I made this steak for us to eat accompanied by a bottle of my favorite N/A sparkling wine, French Bloom https://frenchbloom.com/en-us/products/le-blanc-alcohol-free-sparkling-wine-750ml. It is probably the best thing I have ever cooked. 
 
 ## Ingredients
 
@@ -29,7 +30,7 @@ photos: []
 ## Preparation
 
 1. Remove the meat from the fridge and let sit for 20 minutes.
-2. **Prepare your peppercorns:** Set your peppercorns on a cutting board and, little by little, using the flat side of a large chef's knife, press a (manageable!) cluster of peppercorns until they're crushed. Transfer to a pie dish or similar vessel.
+2. **Prepare your peppercorns:** Set your peppercorns on a cutting board and, little by little, using the flat side of a dough scraper or large chef's knife, press a (manageable!) cluster of peppercorns until they're crushed. Transfer to a pie dish or similar vessel.
 3. Lightly season both sides of the meat with about 3/4 teaspoon salt total. (Be conservative, as you'll be preparing a pan sauce from the meat drippings later, and you can always add salt then.) Dredge the meat in the peppercorns, coating both sides.
 4. Heat the oven to 425 degrees, then heat the oil in a large cast-iron skillet over medium-high. Once the oil is rippling hot — it should sputter if you flick a peppercorn into it — place the meat in the pan and brown on both flat sides, about 4 minutes per side. (If you have a sizable fat cap — a thick layer of white, chewy fat — on either of the smaller sides, sear them off until browned, 30 seconds to 1 minute per side.) If possible, take the temperature of your meat before adding it to the oven, so you have a sense of how long it'll need to cook.
 5. Transfer the pan to the oven and cook to desired doneness, about 3 minutes for medium-rare (the temperature should be about 132 degrees). Remove the pan from the oven and transfer the meat to a cutting board to rest.
