@@ -14,6 +14,10 @@ photos: [clares-cutlets_book-2012.jpg]
 
 Marguerite loves these. Common in Sri Lanka (once called Ceylon) where Grandma Hsu (Clare) was born and raised. Clare met Grandpa Hsu there and was married in a grand military wedding before she left for China in 1945. Any leftovers (chicken, pork, beef, fish, turkey) can be minced to make the filling, but corned beef is best.
 
+## From Marguerite
+
+> This is a crowd pleaser for every party when I was growing up and definitely one of my favorite appetizers. It is a lot of work, especially cutting the shallots into fine slices. My mom, Clare, insisted on slicing it by hand and not using a food processor, to keep all the onion juices into the mixture. The Hsu family always used corned beef. When my godmother, Clare's youngest sister immigrated to US, she showed us how she made cutlets from all sorts of left-over meats, beef, fish, chicken, and even vegetables. Also, instead of deep frying, she showed us how to bake them. Nowadays, we can even use the air fryer to make it less unhealthy. However, I still like my deep-fried corned beef cutlets best.
+
 ## From Rod and Katherine
 
 ## Ingredients

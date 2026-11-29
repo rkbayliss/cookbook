@@ -14,6 +14,10 @@ photos: [clares-milk-candy-toffee_book-2012.jpg]
 
 Mrs. Hsu would make this for Christmas. I could always count on a jar as a present. She would also send a jar every year to my father, who had a big sweet tooth. In fact, one story my father would often recite was when he was a little boy visiting his father's father. He brought a bag of jelly beans for the summer, which his grandmother promptly confiscated. Thereafter throughout the whole summer, the woman would give my father one jellybean a day. The thing that really got him upset was that they were HIS jellybeans. Although he did not eat much in general, he always had a jar of jellybeans sitting around the house as I grew up, and so especially liked this yearly gift from Clare.
 
+## From Marguerite
+
+> This was a Hsu-Christmas tradition in Hong Kong when we were growing up. A week or so before Christmas was Milk-Toffee day (sometimes it lasts two or more days). We made many batches of different flavored milk toffees and then packaged them as gifts for neighbors and friends. A Christmas Eve tradition for us in HK was having Christmas dinner, then played games - mahjong, card games, monopoly etc until it was time for Midnight mass (in HK, midnight mass started at midnight, not like in US when midnight mass starts around 10p and ends at midnight). We would wish each other Merry Christmas only after Christmas Mass. We always had a christmas tree, a small plastic one with cotton wool over it to look like snow (I first saw snow when I was 20 years old in Canada!). Sometimes, MaryAnne and Ronald will make a Christmas poster to hang next to the christmas tree to make it more festive.
+
 ## From Rod and Katherine
 
 ## Ingredients
