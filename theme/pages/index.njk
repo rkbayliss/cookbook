@@ -22,6 +22,18 @@ bodyClass: page-index
       <span class="visually-hidden">Search recipes</span>
       <input type="search" id="search" placeholder="Search {{ all.length }} recipes…" title="Search by name, cook, or ingredient" autocomplete="off">
     </label>
+    <label class="kitchen-select">
+      <span class="kitchen-select-label">Showing</span>
+      <span class="kitchen-select-box">
+        <select id="kitchen" aria-label="Kitchen">
+          <option value="">All kitchens</option>
+          {%- for f in all | families(site.kitchens) %}
+          <option value="{{ f | lower }}">{{ f }} kitchen</option>
+          {%- endfor %}
+        </select>
+      </span>
+    </label>
+    <p class="finder-status" id="finder-status" aria-live="polite"></p>
   </div>
   <figure class="frontis-photo">
     <img src="/assets/header.jpg" srcset="/assets/header-1000.jpg 1000w, /assets/header.jpg 1800w"
@@ -30,16 +42,6 @@ bodyClass: page-index
     <figcaption>Our Wedding Day — September 26, 2026</figcaption>
   </figure>
 </header>
-
-<section class="finder" aria-label="Filter recipes">
-  <div class="kitchens" role="group" aria-label="Kitchen">
-    <button type="button" class="kitchen-link is-on" data-family="">All kitchens</button>
-    {%- for f in all | families(site.kitchens) %}
-    <button type="button" class="kitchen-link" data-family="{{ f | lower }}">{{ f }}</button>
-    {%- endfor %}
-  </div>
-  <p class="finder-status" id="finder-status" aria-live="polite"></p>
-</section>
 
 {#- Two parallel sections: The Recipe Box (everyday) and The Archive (archive: true). -#}
 {%- set sections = [

@@ -68,6 +68,7 @@
   if (search) {
     const entries = $$(".entry");
     const status = $("#finder-status");
+    const kitchen = $("#kitchen");
     const params = new URLSearchParams(location.search);
     const state = { q: params.get("q") || "", family: params.get("family") || "", tag: params.get("tag") || "" };
     search.value = state.q;
@@ -85,7 +86,7 @@
       }
       $$(".chapter").forEach((c) => (c.hidden = !$$(".entry", c).some((e) => !e.hidden)));
       $$(".cookbook-section").forEach((s) => (s.hidden = !$$(".entry", s).some((e) => !e.hidden)));
-      $$("[data-family]").forEach((b) => b.tagName === "BUTTON" && b.classList.toggle("is-on", b.dataset.family === state.family));
+      if (kitchen) kitchen.value = state.family;
       $$("[data-tag]").forEach((b) => b.classList.toggle("is-on", b.dataset.tag === state.tag));
       const filtered = words.length || state.family || state.tag;
       status.textContent = filtered ? (n ? `${n} recipe${n === 1 ? "" : "s"}` : "No recipes match.") : "";
@@ -93,7 +94,7 @@
       history.replaceState(null, "", qs ? `?${qs}${location.hash}` : location.pathname + location.hash);
     };
     search.addEventListener("input", () => { state.q = search.value; apply(); });
-    $$("button[data-family]").forEach((b) => b.addEventListener("click", () => { state.family = b.dataset.family; apply(); }));
+    if (kitchen) kitchen.addEventListener("change", () => { state.family = kitchen.value; apply(); });
     $$("button[data-tag]").forEach((b) => b.addEventListener("click", () => { state.tag = state.tag === b.dataset.tag ? "" : b.dataset.tag; apply(); }));
     apply();
 
