@@ -17,6 +17,7 @@ photos: []             # e.g. [recipe-file-name_2026-carved.jpg]; first one is t
 # Ingredients: equipment first, then ingredients. Preparation: numbered steps, each with a bold lead-in.
 # Gallery: sentimental or contextual photos and words. Each paragraph is one item: a photo line
 # (add it with npm run add-photo first), optionally with words on the line right under it, or
+# a YouTube link on a line of its own (shown as a video), or
 # words on their own (a long one, like a cookbook author's introduction, is shortened with
 # "Read more"). Keep the heading even when it's empty: an empty Gallery isn't shown.
 ---

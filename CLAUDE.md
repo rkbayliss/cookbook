@@ -94,7 +94,9 @@ scripts/                photos.js (photo tidying), build-images.js, build-pdf.js
      Notes in two columns. Each paragraph is one item: a photo line
      `![Alt text](images/<file>.jpg)`, optionally with words on the very next line (they show
      under the photo), or a paragraph of words on its own (shown as a small card). A photo
-     written into the Gallery appears only there, never as the main photo. Photos in
+     written into the Gallery appears only there, never as the main photo. A YouTube link on a
+     line of its own (e.g. `https://www.youtube.com/watch?v=...`) becomes an embedded video, with
+     optional words on the next line; the printed book shows the link instead. Photos in
      `photos:` that aren't placed anywhere else also join the end of the Gallery. Every recipe
      has the heading, left empty (and hidden) until there's something for it. A long card
      (over about 320 characters) is shortened on the site with "Read more"; the book prints it

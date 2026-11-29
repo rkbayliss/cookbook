@@ -179,7 +179,12 @@ export function galleryItems(html, snaps = [], have = {}) {
   const blocks = String(html || "").match(/<(p|ul|ol|blockquote)\b[^>]*>[\s\S]*?<\/\1>/g) || [];
   for (const b of blocks) {
     const img = b.startsWith("<p") && b.match(/<img\b[^>]*>/);
-    if (img) {
+    // A YouTube link on its own line becomes an embedded video; words on the next line go under it.
+    const yt = b.startsWith("<p") && b.match(/^<p[^>]*>\s*<a href="(https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})[^"]*)"[^>]*>[^<]*<\/a>/);
+    if (yt) {
+      const text = b.replace(/^<p[^>]*>|<\/p>$/g, "").replace(/^\s*<a\b[^>]*>[^<]*<\/a>/, "").replace(/^\s*(<br\s*\/?>)?\s*/, "").trim();
+      items.push({ video: yt[2], url: yt[1], text: text ? `<p>${text}</p>` : "" });
+    } else if (img) {
       const name = base((img[0].match(/\ssrc="([^"]+)"/) || [])[1] || "");
       const alt = (img[0].match(/\salt="([^"]*)"/) || [])[1] || "";
       const text = b.replace(/^<p[^>]*>|<\/p>$/g, "").replace(img[0], "").replace(/^\s*(<br\s*\/?>)?\s*/, "").trim();

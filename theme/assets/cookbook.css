@@ -471,6 +471,9 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 
 /* The Gallery after the Notes */
 .recipe-gallery figure { margin: 0 0 1.4rem; }
+.gallery-video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 2px; overflow: hidden; }
+.gallery-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.gallery-video-link { display: none; }
 
 /* Tap to enlarge */
 a.zoom { display: block; cursor: zoom-in; }
@@ -490,5 +493,7 @@ a.zoom { display: block; cursor: zoom-in; }
   .recipe-gallery-section { max-width: none; }
   .gallery-note.clamped p { display: block; -webkit-line-clamp: none; line-clamp: none; overflow: visible; }
   .gallery-more { display: none; }
+  .gallery-video-frame { display: none; }
+  .gallery-video-link { display: block; font-style: italic; color: var(--ink-soft); margin: 0; }
   .zoom-hint { display: none; }
 }
