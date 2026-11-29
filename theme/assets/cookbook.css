@@ -323,6 +323,10 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 /* ---------- About the cookbook ---------- */
 .about { max-width: var(--measure); margin: 0 auto; }
 .about-section { margin: 0 0 2.6rem; }
+.about-section code { font-size: 0.8em; background: color-mix(in srgb, var(--rule) 18%, var(--paper)); padding: 0.05em 0.3em; border-radius: 3px; }
+.about-section pre { font-size: 0.85em; line-height: 1.5; background: color-mix(in srgb, var(--rule) 14%, var(--paper)); border: 1px solid var(--rule); border-radius: 3px; padding: 0.9rem 1.1rem; overflow-x: auto; }
+.about-section pre code { background: none; padding: 0; font-size: 1em; }
+.about-section li { margin-bottom: 0.45em; }
 .about-section p { margin: 0 0 0.9em; text-wrap: pretty; }
 .about .story-label, .design .story-label {
   font-weight: 400; font-style: normal; font-variant-caps: all-small-caps; letter-spacing: 0.14em; color: var(--accent);
@@ -350,7 +354,7 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .about-section h3 { font-weight: 400; font-style: italic; font-size: 1.5em; text-align: center; margin: 0.4rem 0 1.2rem; }
 .about-section p:last-child:not(:first-child) { text-align: right; font-style: italic; color: var(--ink-soft); }
 /* A section foreword is ordinary paragraphs, no sign-off line */
-.foreword .about-section p:last-child:not(:first-child), .pantry .about-section p:last-child:not(:first-child) { text-align: inherit; font-style: inherit; color: inherit; }
+.foreword .about-section p:last-child:not(:first-child), .pantry .about-section p:last-child:not(:first-child), .guide .about-section p:last-child:not(:first-child) { text-align: inherit; font-style: inherit; color: inherit; }
 
 /* The original description from the 2012 book, set like a note tucked into the new one:
    an older, slightly darker slip of paper with a fine border and its page reference. */
