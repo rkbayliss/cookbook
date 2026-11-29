@@ -121,6 +121,8 @@ function pageFigures(html) {
     const title = (img.match(/\stitle="([^"]*)"/) || [])[1];
     const src = (img.match(/\ssrc="([^"]*)"/) || [])[1] || "";
     const cap = title ?? photoCaption(src);
+    // A linked photo (e.g. the 2012 cover) opens its link in a new tab.
+    inner = inner.replace(/<a\b(?![^>]*\btarget=)/, '<a target="_blank" rel="noopener"');
     return `<figure class="page-photo">${inner.replace(/\stitle="[^"]*"/, "")}${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`;
   });
 }
