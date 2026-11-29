@@ -8,11 +8,9 @@ serves: 16 to 18 buns
 time: 1 hour, plus cooling and 3 hours' resting
 status: draft
 source: "NYT Cooking, Cardamom Buns (recipe from Fabrique bakery, adapted by Charlotte Druckman): https://cooking.nytimes.com/recipes/1020437-cardamom-buns"
-story_by: Charlotte Druckman of NYT Cooking
+story_by:
 photos: []
 ---
-
-If you're not sure what green-podded cardamom tastes like, there's no better way to find out than by tasting a Swedish kardemummabulle, a sweet bun perfumed with the southern Indian spice. The best place to try it would be at Fabrique, a Stockholm bakery that has opened a location in New York. Here, the knotted pastry is at its buttery finest, imbued with the piney warmth of the spice. The second-best place to try it would be at home, in your own kitchen, where, with a few adjustments, you can replicate the original. Yours will use less potent forms of cardamom — the store-bought ground version and the whole pods, instead of the fresh, coarsely ground seeds painstakingly removed from their shells — and may look slightly less put-together than those shaped by the professionals. And, unlike cinnamon rolls, these cardamom buns won't rise as tall or be as fluffy — but they will taste so good that no one will care.
 
 ## From Rod and Katherine
 
@@ -65,3 +63,7 @@ If you're not sure what green-podded cardamom tastes like, there's no better way
 
 - **From Sabrina:** "I've been adding more milk than the recipe calls for though, about 1/4 cup, given the dry weather. And also the milk has to be warm."
 - **Tip:** If you wish to use cardamom pods and grind them yourself for a more intense flavor, use 30 whole pods per finely ground tablespoon. (For a less potent flavor that still uses freshly ground whole pods, use 20 pods per finely ground tablespoon.) You can also use decorticated cardamom seeds (those extracted from the husks). They're available at specialty stores and online (or you can remove the seeds from fresh cardamom pods yourself). Coarsely grind the seeds with a mortar and pestle or an electric spice grinder: You'll want to use 1 tablespoon whole seeds each for the dough and the filling, but if you're at all cardamom-shy, start with 2 teaspoons whole seeds each.
+
+## Gallery
+
+If you're not sure what green-podded cardamom tastes like, there's no better way to find out than by tasting a Swedish kardemummabulle, a sweet bun perfumed with the southern Indian spice. The best place to try it would be at Fabrique, a Stockholm bakery that has opened a location in New York. Here, the knotted pastry is at its buttery finest, imbued with the piney warmth of the spice. The second-best place to try it would be at home, in your own kitchen, where, with a few adjustments, you can replicate the original. Yours will use less potent forms of cardamom — the store-bought ground version and the whole pods, instead of the fresh, coarsely ground seeds painstakingly removed from their shells — and may look slightly less put-together than those shaped by the professionals. And, unlike cinnamon rolls, these cardamom buns won't rise as tall or be as fluffy — but they will taste so good that no one will care. —Charlotte Druckman, NYT Cooking

@@ -8,11 +8,9 @@ serves: 2
 time: 1 hour (prep 10 minutes, cook 50 minutes)
 status: draft
 source: "NYT Cooking, Steak au Poivre for Two, by Alexa Weibel: https://cooking.nytimes.com/recipes/1026264-steak-au-poivre-for-two"
-story_by: Alexa Weibel of NYT Cooking
+story_by:
 photos: []
 ---
-
-A celebratory French dish that likely originated in Paris in the 1920s, steak au poivre might be associated with white-tablecloth dining, but it is a recipe that you can easily make at home for a fraction of the price. It begins with a piece of beef that is crusted in crushed peppercorns, then topped with a silky, peppery Cognac pan sauce. In this version, using one large, well-marbled rib-eye steak instead of two individual filets means it's more affordable, more flavorful and simpler to cook. (Preparing one perfect steak is easier than two.) Season generously, sear on the stovetop, then finish in the oven for even cooking. Let it rest while you prepare your pan sauce. Slice your steak into generous slabs and fan it out over your sauce, a move that makes the meat look more plentiful and the finished dish more lavish than if you drizzled the sauce on top.
 
 ## From Katherine
 
@@ -43,3 +41,7 @@ A celebratory French dish that likely originated in Paris in the 1920s, steak au
 ## Notes
 
 - **Tip:** The rib-eye has a good amount of fat, which lends a lot of flavor, but you could also use a strip steak of similar proportions, a slightly cheaper option, or even filet mignon (you'd want two 6- to 8-ounce pieces, each about 2 inches thick), if you're feeling fancy.
+
+## Gallery
+
+A celebratory French dish that likely originated in Paris in the 1920s, steak au poivre might be associated with white-tablecloth dining, but it is a recipe that you can easily make at home for a fraction of the price. It begins with a piece of beef that is crusted in crushed peppercorns, then topped with a silky, peppery Cognac pan sauce. In this version, using one large, well-marbled rib-eye steak instead of two individual filets means it's more affordable, more flavorful and simpler to cook. (Preparing one perfect steak is easier than two.) Season generously, sear on the stovetop, then finish in the oven for even cooking. Let it rest while you prepare your pan sauce. Slice your steak into generous slabs and fan it out over your sauce, a move that makes the meat look more plentiful and the finished dish more lavish than if you drizzled the sauce on top. —Alexa Weibel, NYT Cooking
