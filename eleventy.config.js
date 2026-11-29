@@ -51,9 +51,15 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("aboutSections", aboutSections);
   eleventyConfig.addFilter("typography", typography);
   // A recipe's source: any web address in it becomes a link, shown as the site's name.
-  eleventyConfig.addFilter("linkUrls", (s) =>
-    String(s ?? "").replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)"']/g, (u) => `<a href="${u}">${new URL(u).hostname.replace(/^www\./, "")}</a>`),
-  );
+  // "Name of the source: https://..." links the name itself; any other web address shows as its site name.
+  // Links open in a new tab.
+  eleventyConfig.addFilter("linkUrls", (s) => {
+    const url = /https?:\/\/[^\s<]+[^\s<.,;:!?)"']/g;
+    const a = (u, text) => `<a href="${u}" target="_blank" rel="noopener">${text}</a>`;
+    const m = String(s ?? "").match(/^([\s\S]+?):\s*(https?:\/\/\S+)\s*$/);
+    if (m && !url.test(m[1])) return a(m[2], m[1]);
+    return String(s ?? "").replace(url, (u) => a(u, new URL(u).hostname.replace(/^www\./, "")));
+  });
   eleventyConfig.addFilter("slugify", slugify);
   eleventyConfig.addFilter("photoName", (file) => path.basename(String(file)).replace(/\.[^.]+$/, ""));
   eleventyConfig.addFilter("photoCaption", photoCaption);
