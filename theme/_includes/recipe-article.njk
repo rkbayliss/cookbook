@@ -9,6 +9,8 @@
     <p class="recipe-kicker">{% if rd.archive %}{{ site.archive.name }} · {% endif %}{{ rd.category }}{% if rd.from %} · {{ rd.from }} kitchen{% endif %}</p>
     <h1 class="recipe-title">{{ rd.title | typography }}</h1>
     {%- if rd.credit %}<p class="recipe-credit">from {{ rd.credit }}</p>{% endif %}
+    {#- Where a recipe came from (a website or book). The 2012-book recipes show theirs with Bill's description instead. -#}
+    {%- if rd.source and not ((rhtml | sections).intro | trim) %}<p class="recipe-source">{{ rd.source | typography | linkUrls | safe }}</p>{% endif %}
     {%- if rd.serves or rd.time %}
     <dl class="recipe-facts">
       {%- if rd.serves %}<div><dt>Serves</dt><dd>{{ rd.serves }}</dd></div>{% endif %}
@@ -101,5 +103,4 @@
   </section>
   {%- endif %}
 
-  {%- if rd.source and not fromBook %}<p class="recipe-source">{{ rd.source | typography | linkUrls | safe }}</p>{% endif %}
 </article>

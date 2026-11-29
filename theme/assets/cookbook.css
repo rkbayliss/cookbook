@@ -260,7 +260,7 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .gallery-note > :last-child { margin-bottom: 0; }
 .recipe-story img, .recipe-method img, .recipe-notes img { margin: 1rem auto; border-radius: 2px; }
 
-.recipe-source { text-align: center; font-style: italic; color: var(--ink-faint); font-size: 0.88em; margin: 2.6rem auto 0; }
+.recipe-source { text-align: center; font-style: italic; color: var(--ink-faint); font-size: 0.9em; max-width: 34rem; margin: 0.35rem auto 0; text-wrap: balance; }
 .recipe-tags { text-align: center; margin: 1rem auto 0; display: flex; justify-content: center; gap: 0.6rem; font-size: 0.88em; }
 .recipe-tags a { color: var(--ink-faint); font-variant-caps: all-small-caps; letter-spacing: 0.1em; text-decoration: none; }
 .recipe-tags a::before { content: "· "; }

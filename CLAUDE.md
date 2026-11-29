@@ -51,7 +51,11 @@ scripts/                photos.js (photo tidying), build-images.js, build-pdf.js
     didn't really grow up eating them). They get their own section at the end of the home page
     and their own final part in the PDF. Leave it out, or set `false`, for everything else.
     Only Rod or Katherine decide what goes in; don't move recipes there on your own judgment.
-  - `source`: only for recipes from another book, e.g. `"Paseman Family Cookbook (2012), page 47"`.
+  - `source`: only for recipes from another book or a website, e.g.
+    `"Paseman Family Cookbook (2012), page 47"` or `"Adapted from NYT Cooking, Cardamom Buns: https://..."`.
+    Start it with "Adapted from" when the recipe has been changed from the original; say what
+    changed in the Notes or the From section. It shows under the title (a web address becomes a
+    link); when the recipe has an original description, it shows under that instead.
   - `story_by`: who wrote the original description (the first paragraph), e.g. `Bill`. It
     shows as "From Bill" above it. Blank if there isn't an original description, or if
     Rod and Katherine wrote it.
