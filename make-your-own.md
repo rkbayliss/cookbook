@@ -13,18 +13,15 @@ Each "## " heading is a section; an empty section isn't shown. Replace the lorem
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
 
+## The structure of this website
+Each recipe is its on markdown (.md) file. This is a super lightweight formatting style which lets you flexibly share the recipes within your own site, between sites, and in a .pdf format if you so desire. It also means if you decide to stop hosting the website, you can keep the recipes handy and reformat them later if you desire.
+
+We (currently) store the whole thing on github where Rod and Katherine can both contribute. 
+
 ## Gathering the recipes
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
-
-## One file per recipe
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
+Every time you or a loved one cooks something, keep your laptop open and take notes! My dad did so much of the hard work here. 
 
 ## Turning it into a website and a book
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
-
-## Keeping it going
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
