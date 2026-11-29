@@ -13,12 +13,8 @@ import { PDFDocument, PDFDict, PDFName, PDFString, PDFHexString, PDFArray, PDFRe
 
 const SITE = path.resolve("_site");
 const PREFIX = (process.env.PATH_PREFIX || "/").replace(/\/?$/, "/");
-const EDITIONS = [
-  ["book/", "family-cookbook.pdf"],
-  ["book/rkbayliss/", "rkbayliss-kitchen.pdf"],
-  ["book/bayliss/", "bayliss-kitchen.pdf"],
-  ["book/paseman/", "paseman-kitchen.pdf"],
-];
+// The whole book, then one per kitchen (theme/_data/editions.js, from site.json).
+const EDITIONS = (await import("../theme/_data/editions.js")).default.map((e) => [e.slug ? `book/${e.slug}/` : "book/", e.pdf]);
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml" };
 
 // A tiny static server, so the pages load exactly as they would on the live site.

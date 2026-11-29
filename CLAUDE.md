@@ -171,6 +171,21 @@ The site is **public**. Photos must never carry location (GPS) data.
   anything pushed to GitHub stays in its history, so tidy photos **before** committing.
 - To show a photo inside the method or notes: `![Caption](images/<file>.jpg)`.
 
+## Site settings
+
+`theme/_data/site.json` holds what's particular to this family's site: the title and tagline,
+the kitchens (in order; each has a folder in `recipes/` and its own PDF), the links across the
+top of the home page (`nav`), the link to the original 2012 book (`original`), and the header
+photo beside the title (`headerPhoto`: a file in `theme/assets/` plus a `-1000` copy, its alt
+text and caption). Change these there, not in the templates.
+
+## Others making their own
+
+The repository is a GitHub template, so anyone can copy it from the Make Your Own page.
+`npm run start-fresh -- --yes` (`scripts/start-fresh.js`) turns a copy into a blank cookbook. It
+refuses to run in this repository. When you change something it relies on (site.json fields,
+folders, the about/pantry formats), keep it working.
+
 ## Design guide
 
 `theme/pages/design.njk` (`/design/`, linked in the footer) describes the page layouts and

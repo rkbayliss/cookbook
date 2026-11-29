@@ -140,7 +140,7 @@ eleventyExcludeFromCollections: true
     <div class="design-specimen recipe">
       <section class="recipe-gallery-section" style="margin-top: 0"><h2>Gallery</h2>
         <div class="recipe-gallery">
-          <figure class="gallery-photo"><img src="/images/lemon-posset_2023-fruit-birthday-800.jpg" alt="Katherine and her sister at the table"><figcaption><span class="gallery-caption">2023 · Fruit birthday</span><p>Words written under a photo show here.</p></figcaption></figure>
+          {% if photoFiles["lemon-posset_2023-fruit-birthday"] %}<figure class="gallery-photo"><img src="/images/lemon-posset_2023-fruit-birthday-800.jpg" alt="Katherine and her sister at the table"><figcaption><span class="gallery-caption">2023 · Fruit birthday</span><p>Words written under a photo show here.</p></figcaption></figure>{% endif %}
           <div class="gallery-note"><p>A memory or a bit of context with no photo becomes a small card of its own. A long one, like a cookbook author's introduction, shows its first few lines with “Read more”.</p></div>
         </div>
       </section>
@@ -156,7 +156,7 @@ eleventyExcludeFromCollections: true
           <div class="pantry-entries"><div class="pantry-entry"><p><strong>Yellow onions.</strong> The foundation of all great things.</p></div><div class="pantry-entry"><p><strong>Canned tomatoes.</strong> Great for shakshuka, pasta, chili.</p></div></div>
         </section>
       </div>
-      <figure class="page-photo" style="margin-top: 1.4rem"><img src="/images/about_waltraud-paseman-800.jpg" alt="Waltraud Paseman" style="max-height: 16rem"><figcaption>Waltraud Paseman, Bill's mother</figcaption></figure>
+      {% if photoFiles["about_waltraud-paseman"] %}<figure class="page-photo" style="margin-top: 1.4rem"><img src="/images/about_waltraud-paseman-800.jpg" alt="Waltraud Paseman" style="max-height: 16rem"><figcaption>Waltraud Paseman, Bill's mother</figcaption></figure>{% endif %}
     </div>
     <p class="design-note"><b>Pantry</b>: plain staples gathered on one line, then glossary entries (bold name, then the words) for items with something to say; equipment entries can add a photo and a link. <b>Page photo</b>: a photo on a line of its own, centred and captioned.</p>
   </section>

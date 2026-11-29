@@ -7,7 +7,8 @@
     "start": "node scripts/build-images.js && eleventy --serve",
     "pdf": "node scripts/build-pdf.js",
     "photos": "node scripts/photos.js",
-    "add-photo": "node scripts/photos.js add"
+    "add-photo": "node scripts/photos.js add",
+    "start-fresh": "node scripts/start-fresh.js"
   },
   "type": "module",
   "private": true,

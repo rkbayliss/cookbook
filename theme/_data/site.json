@@ -4,7 +4,38 @@
   "repo": "https://github.com/rkbayliss/cookbook",
   "branch": "main",
   "lang": "en",
-  "kitchens": ["RKBayliss", "Bayliss", "Paseman"],
+  "kitchens": [
+    "RKBayliss",
+    "Bayliss",
+    "Paseman"
+  ],
+  "nav": [
+    {
+      "text": "About the cookbook",
+      "url": "/about/"
+    },
+    {
+      "text": "The Paseman Bayliss Pantry",
+      "url": "/pantry/"
+    },
+    {
+      "text": "Make your own cookbook",
+      "url": "/make-your-own/"
+    },
+    {
+      "text": "The original 2012 cookbook",
+      "url": "https://paseman.com/Family/Cookbooks/20120101PasemanCookbook.pdf"
+    }
+  ],
+  "original": {
+    "text": "the 2012 Paseman Family Cookbook",
+    "url": "https://paseman.com/Family/Cookbooks/20120101PasemanCookbook.pdf"
+  },
+  "headerPhoto": {
+    "file": "header.jpg",
+    "alt": "Rod and Katherine on their wedding day, foreheads together, both smiling",
+    "caption": "Our Wedding Day — September 26, 2026"
+  },
   "recipeBox": {
     "name": "The Recipe Box",
     "blurb": "The foods in our daily rotation"

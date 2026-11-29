@@ -3,11 +3,6 @@ pagination:
   data: editions
   size: 1
   alias: edition
-editions:
-  - { slug: "", family: "", name: "" }
-  - { slug: "rkbayliss", family: "RKBayliss", name: "The RKBayliss Kitchen" }
-  - { slug: "bayliss", family: "Bayliss", name: "The Bayliss Kitchen" }
-  - { slug: "paseman", family: "Paseman", name: "The Paseman Kitchen" }
 permalink: "/book/{% if edition.slug %}{{ edition.slug }}/{% endif %}"
 eleventyExcludeFromCollections: true
 ---
