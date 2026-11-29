@@ -36,3 +36,5 @@ Mom used to make a lot of these for Christmas. But tastes change and now, no one
 
 - Marguerite and I used to argue about the best way to boil an egg. I would puncture the egg's air bubble end with a pin and drop it in boiling water. Marguerite would put the eggs in room temperature water and bring the water to a boil slowly. Turns out that her way results in fewer cracked eggs. Eggs are ready about 5-10 minutes after the water starts to boil. Immediately cool eggs in cold water so that the egg membrane separates from the shell, making it easier to peel. Best hard boiled eggs have light yellow yolk. If yolk starts to become bluish black, try boiling for shorter time.
 - Photos in the 2012 book: DSCN0067.JPG
+
+## Gallery

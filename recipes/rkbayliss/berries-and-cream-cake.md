@@ -18,3 +18,5 @@ photos: [berries-and-cream-cake_2021-a-slice-on-the-porch.jpg, berries-and-cream
 ## Preparation
 
 ## Notes
+
+## Gallery

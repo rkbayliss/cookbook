@@ -41,3 +41,5 @@ My dad didn't make this too much when I was a kid, but since I've been an adult 
 5. Add the broth, 2 tablespoons of lemon juice and the thyme and bring the mixture to a boil, stirring constantly.
 6. Return the chicken to the skillet, reduce the heat to medium-low and cover the skillet. Cook until the chicken is tender and opaque throughout, about 5 minutes.
 7. Divide the chicken among 4 plates. Stir in the remaining 1 tablespoon lemon juice into the sauce in the skillet and pour over the chicken. Serve the chicken with lemon wedges and a sprinkling of parsley, if desired.
+
+## Gallery

@@ -40,3 +40,5 @@ Kat would always order this at the local pancake house, and it was very expensiv
 ## Notes
 
 - Photos in the 2012 book: IMG_3527a
+
+## Gallery

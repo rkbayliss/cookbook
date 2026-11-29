@@ -51,3 +51,5 @@ Jeremy made this for Cheyenne and Luis' wedding pot luck. As the legend goes, he
 
 - **From Jeremy:** "Yellow onions go underneath cut side down so it stacks on top, and fat side up so as it renders the fat slides through the meat."
 - **November 2026 (Katherine's first try):** salted by feel before marinating and it came out a little too salty, so go lighter on the salt. Our yellow onions were enormous and five didn't fit; use as many halves as cover the bottom of the pot.
+
+## Gallery

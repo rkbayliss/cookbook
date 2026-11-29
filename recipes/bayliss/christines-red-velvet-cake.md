@@ -53,3 +53,5 @@ photos: []
 
 1. Blend all ingredients together well
 2. Spread on cake
+
+## Gallery

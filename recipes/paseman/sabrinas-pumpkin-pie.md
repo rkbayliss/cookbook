@@ -49,3 +49,5 @@ Sabrina has made this pumpkin pie from scratch for several Thanksgivings. It als
 
 - Original recipe: http://www.foodnetwork.com/recipes/traditional-pumpkin-pie-recipe/index.html
 - Photos in the 2012 book: IMG4815
+
+## Gallery

@@ -35,3 +35,5 @@ This was one of the staples of my childhood. Even though we attribute it to Ray,
 ## Notes
 
 - One thing that took me a long time to learn is the value of using meat at room temperature. Putting cold meat in a dish means that it takes cooking time to bring the meat to room temperature before it cooks. So working with room temperature meat in essence "pre cooks" the meat, requiring less time in the oven, pan or sauce. Keep the oven open slightly while broiling to prevent burning chicken and to enable easy checks of the progress. bcam 050a
+
+## Gallery

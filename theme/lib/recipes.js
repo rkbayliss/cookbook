@@ -186,7 +186,10 @@ export function galleryItems(html, snaps = [], have = {}) {
       // A photo that isn't in recipes/images (a typo, or the template's example) is left out.
       if (have[name]) items.push({ photo: name, alt, caption: photoCaption(name), text: text ? `<p>${text}</p>` : "" });
       else if (text) items.push({ text: `<p>${text}</p>` });
-    } else if (b.replace(/<[^>]+>|\s/g, "")) items.push({ text: b });
+    } else if (b.replace(/<[^>]+>|\s/g, "")) {
+      // A long card (e.g. a cookbook author's introduction) is shortened on screen, with "Read more".
+      items.push({ text: b, long: b.replace(/<[^>]+>/g, "").length > 320 });
+    }
   }
   const used = new Set(items.map((i) => i.photo).filter(Boolean));
   for (const f of snaps || []) if (!used.has(base(f))) items.push({ photo: base(f), alt: "", caption: photoCaption(f), text: "" });

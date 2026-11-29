@@ -32,3 +32,5 @@ My dad loves cauliflower. When I was younger, he would marvel at the enormous ca
 ## Notes
 - Lately he told me he makes the bread sauce in the same pan as the cauliflower once it's done cooking. "like any good cook, I am always trying to minimize the number of dishes I have to wash after cooking"
 - Photos in the 2012 book: IMG_4785.JPG
+
+## Gallery

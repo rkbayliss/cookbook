@@ -42,3 +42,5 @@ Mom used to make "Chicken and Rice" occasionally. Here is my best recollection o
 ## Notes
 
 - In the Summer of 2005, I had a summer job with Texaco Research in a Dallas suburb called "Duncanville" and rented one side of a Duplex. 105 degrees with no air conditioning. I wrote up notes on my music synthesizer during my free time and had to wrap a piece of paper around my forearm so that the sweat wouldn't smear the ink as I wrote. I made this dish in a pressure cooker I had brought with me and mistakenly left it out on the stove. After only 24 hours, it had grown a feathery variety of mold. That's the thing about Texas. Most things will grow there, and the only gardening implement you really need is a machete.
+
+## Gallery

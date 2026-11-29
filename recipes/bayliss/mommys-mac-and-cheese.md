@@ -51,3 +51,5 @@ Sometimes I add a little parmesan which gives it that little something extra
 6. Grease bottom of a deep casserole dish and add the macaroni and cheese
 7. Top casserole dish with shredded cheddar and smoked paprika.
 8. Bake for 25 minutes
+
+## Gallery

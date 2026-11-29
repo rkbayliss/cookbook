@@ -86,12 +86,16 @@ scripts/                photos.js (photo tidying), build-images.js, build-pdf.js
      e.g. `- **Thanksgiving 2026:** brined 48h, too salty at the drumsticks. Try 36h.`
      Add new dated notes at the end. Never delete or rewrite earlier ones; they are the
      family's history of the dish.
-  6. `## Gallery` (optional): sentimental or contextual photos and words, shown after the
+  6. `## Gallery`: sentimental or contextual photos and words, shown after the
      Notes in two columns. Each paragraph is one item: a photo line
      `![Alt text](images/<file>.jpg)`, optionally with words on the very next line (they show
      under the photo), or a paragraph of words on its own (shown as a small card). A photo
      written into the Gallery appears only there, never as the main photo. Photos in
-     `photos:` that aren't placed anywhere else also join the end of the Gallery.
+     `photos:` that aren't placed anywhere else also join the end of the Gallery. Every recipe
+     has the heading, left empty (and hidden) until there's something for it. A long card
+     (over about 320 characters) is shortened on the site with "Read more"; the book prints it
+     in full. When a recipe is copied from a website or book, its author's introduction goes
+     here as a card ending `—<Author>, <Publication>`, not at the top.
 - Write fractions as `1/2`, `1 1/2`. The site turns them into ½ and 1½ by itself.
 - Link to another recipe with `[[file-name|Display Text]]`, e.g.
   `[[turkey-gravy-and-carcass-stock|Turkey Gravy and Carcass Stock]]`.

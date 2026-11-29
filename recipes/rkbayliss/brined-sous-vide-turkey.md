@@ -55,3 +55,5 @@ You want 1lb of turkey per person at the meal. For a 12 lb bird, start thawing o
 - For crispier skin, make sure the turkey is completely dry. The brine kit suggests air drying it uncovered in the refrigerator for up to 2 days.
 - Food safety: 130°F is the very bottom of the safe range for sous vide poultry. It's only safe because of the long cook time, and the water must stay at or above 130°F the whole time. Many sous vide cooks use about 135°F to 140°F for light meat for more margin.
 - Save the carcass, the neck, and the liquid from the bags for the [[turkey-gravy-and-carcass-stock|Turkey Gravy and Carcass Stock]].
+
+## Gallery

@@ -37,3 +37,5 @@ When I lived in Germany, I would occasionally dip a small Brie in egg and breadc
 
 - I've made many modifications to many recipes over the years. This is the only one I've ever invented from scratch. If the Cheese is not room temperature when it hits the oven, it will not melt in the middle.
 - Photos in the 2012 book: Picture 003.jpg
+
+## Gallery

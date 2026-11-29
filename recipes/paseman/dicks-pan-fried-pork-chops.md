@@ -34,3 +34,5 @@ Mom and Dad had a tempestuous relationship. They split when I was 3, 13 and fina
 ## Notes
 
 - Until the day he died, Dad was a big fan of pork chops. His favorite place to eat them was at Kelly's near the intersection of 610 south and 45 near Hobby airport in Houston Texas. A variation of this dish that works well is to wrap the pork chops in saran wrap with pieces of rosemary between the chops for a few days. Rosemary grows like a weed in California, so there is really no excuse to not have a fresh bush of it near your kitchen window.
+
+## Gallery

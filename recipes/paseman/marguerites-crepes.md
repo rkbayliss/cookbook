@@ -40,3 +40,5 @@ Marguerite really likes crepes. Here is a picture of Sabrina and Katherine makin
 ## Notes
 
 - We usually like to serve these with sliced fruit, powdered sugar and fresh whipped cream.
+
+## Gallery

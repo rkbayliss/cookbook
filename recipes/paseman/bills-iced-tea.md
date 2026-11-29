@@ -34,3 +34,5 @@ If harvested early, a Tea plant produces Green Tea. Harvested Later, it becomes 
 ## Notes
 
 - Dickie explained to me that tea tastes differently everytime you reuse the teabag (and even if you steep it for different periods of time in a single use) because different oils and chemical leak out. I know for sure that the longer you leave a teabag in hot water, the more tannin (which is bitter) come out. Tannin is what they used for tanning leather.
+
+## Gallery

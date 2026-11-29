@@ -55,3 +55,5 @@ I saw Stanley Tucci's movie of the same name and had wanted to cook this dish fo
 - Marguerite and the kids were very polite, but the dish is HUGH and very filling. As a result, I wound up eating most of the 16 servings myself. http://www.kitchenlink.com/cookbooks/1999/06881
 - 159028_1.html
 - Photos in the 2012 book: IMG_5012
+
+## Gallery

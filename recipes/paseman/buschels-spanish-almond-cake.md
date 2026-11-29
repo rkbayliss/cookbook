@@ -33,3 +33,5 @@ Margot Pfeiffer Scholtz (My Grandmother on my mother's side) took in Borders aft
 ## Notes
 
 - This is a variant of a German Madeltorte (Almond Tort Cockaigne in "Joy of Cooking"). However, JOC's recipe separates the eggs and folds in the beaten whites before baking. It also adds lemon zest and juice, which Marguerite and Kat found disagreeable.
+
+## Gallery

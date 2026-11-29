@@ -32,3 +32,5 @@ Chris, Marguerite's Sister, is a registered nurse and was there for each of our 
 1. Heat oven to 350 degrees F. Grease 8" square baking pan. Beat butter and 1/4 cup of the powdered sugar in large bowl at medium speed until combined. At low speed, beat in 1 cup of the flour. Press inot bottom of pan. Bake 15 minutes or until set.
 2. Meanwhile, whisk eggs in medium bowl. Whisk in sugar, remaining 3 tablespoons flour and lemon juice.
 3. Arrange peaches over crust to cover completely. Pour egg mixture over peaches. Bake 35 to 40 minutes or until set (do not overbrown). Cool on wire rack. Sprinkle with powdered sugar right before serving.
+
+## Gallery

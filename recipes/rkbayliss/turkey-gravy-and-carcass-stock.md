@@ -47,3 +47,5 @@ Goes with the [[brined-sous-vide-turkey|Brined Sous Vide Turkey]]. No exact meas
 - The stock isn't for the gravy; it's just to have. Freeze it and use it during the year.
 - The basic formula for gravy is fat, flour, and cooking liquid. Any fat works; bacon fat is what was used here.
 - Thanksgiving 2026: 
+
+## Gallery

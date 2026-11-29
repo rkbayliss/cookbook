@@ -42,3 +42,5 @@ Recipe will yield about ½ cup. Store in a spice jar in spice cabinet
 - You can adjust the salt to your preference, or completely omit it from this recipe
 - Keep spices and herbs away from heat and moisture. Although spices and herbs will keep for a long time if stored properly (4 years), they will lose their strength
 - To tell if your spices are still fresh, just look at their color and if the color has faded, their flavor probably has faded as well
+
+## Gallery

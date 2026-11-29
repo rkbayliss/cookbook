@@ -35,3 +35,5 @@ This is one of 3 types of cookie Mom (Waltraud Paseman) would make around Christ
 
 - The nuts originally came from the pecan tree in the back of Mom's house on Holly Street. The last of the tree blew down in September 2011, but I still have a few of its nuts in the refrigerator. The rolls may be frozen for later use. I usually watch the first batch closely, that one determines the best baking time for the particular oven I use. When baking, the one thing I often forget is the importance of butter temperature. If it is too cold when combined with sugar and flour, it won't mix properly. If it is too liquid, the end product has poor texture. IMG_0260.JPG <- Card
 - Photos in the 2012 book: DSCN5703.JPG
+
+## Gallery

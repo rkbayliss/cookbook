@@ -16,3 +16,5 @@ photos: []
 ## Preparation
 
 1. 1 of sour 2 of sweet 3 of strong 4 of weak
+
+## Gallery

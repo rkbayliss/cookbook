@@ -38,3 +38,5 @@ Aunt B used to make these
 ## Notes
 
 - I know this says to not cook the yams all the way, but DO NOT undercook them. Too tender is better than too tough
+
+## Gallery

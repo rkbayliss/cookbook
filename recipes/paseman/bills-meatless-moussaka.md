@@ -61,3 +61,5 @@ This was my primary dish when I went to graduate school at MIT. Each Saturday I 
 
 - Dish can be prepared several hours before baking and refrigerated until about an hour before serving. This actually makes it better because it gives the flavors time to mix and mingle. Eggplants release a -lot- of water, so make sure you set up pans to catch it or towels to absorb it.
 - Photos in the 2012 book: IMG_0259.JPG
+
+## Gallery

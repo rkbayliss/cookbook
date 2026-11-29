@@ -28,3 +28,5 @@ This is one of my (Marguerite's) favorite quick recipes along with many of the o
 ## Preparation
 
 1. The simple instruction is to mix all these together. On the stove: 1) To make soft boiled egg, cool egg to room temperature. Heat water in small pot till it comes to hard boil. Put egg into boiling water for 2-3 minutes. Cool under cold water immediately. Break with teaspoon and pour over hot rice. Add salt pepper, soy sauce over egg, (add butter and/or sesame oil to rice if desired) and mix well. 2) To make rice, 1 cup of rice to 2 cups of water, steam for 20 minutes. You can, of course, make rice using the rice cooker. In the microwave: 1) Heat up the cooked rice for 3-4 minutes to make it really hot. 2) Break the egg over the rice. If the egg is too raw for you, microwave for 20-30 seconds. Add Add salt pepper, soy sauce over egg, (add butter to rice if desired) and mix well.
+
+## Gallery

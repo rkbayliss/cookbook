@@ -55,3 +55,5 @@ Marguerite loves these. Common in Sri Lanka (once called Ceylon) where Grandma H
 
 - Grandma's tips: Marinate beef and pork with more cloves than cardamom. Marinate other meats with more cardamom than cloves. Other tips: Use medium to medium-high heat to deep fry cutlets until they float. Always cool cutlets to room temp before deep frying. If cutlets are colder than room temp, then get the oil a little hotter first, and put cold cutlets in one at a time so as not to cool the oil too much. Maintaining heat at medium to medium/hot is essential. If oil is not hot enough, cutlet will disintegrate in the oil. If oil is too hot, then cutlet will burn on the outside and be still cold in the middle. Baking is the healthier alternative, but definitely not as tasty. You can try 350F for 10-15 minutes for a tray of 24 cutlets.
 - Photos in the 2012 book: mcam011.jpg
+
+## Gallery

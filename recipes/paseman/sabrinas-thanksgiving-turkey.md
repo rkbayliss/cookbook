@@ -55,3 +55,5 @@ Sabrina started cooking the Family's Thanksgiving Turkey when she was 13. This i
 
 - Sabrina got this recipe from Alton Brown's "Good Eats" program on the Food Network. As Alton discusses, the problem with turkey is creating a nice brown skin on two types of meat (dark and white) while keeping the white meat moist. Alton did this with three tricks. First, he marinates the meat, second, he cooks at two temperatures and finally, he makes the turkey wear a hat. ;) More detail below: http://www.foodnetwork.com/recipes/alton-brown/g good-eats-roast-turkey-recipe/index.html
 - Photos in the 2012 book: IMG_4812.JPG
+
+## Gallery

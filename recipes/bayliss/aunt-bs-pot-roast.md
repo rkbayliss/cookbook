@@ -61,3 +61,5 @@ Pictured: preparing the pot roast at Christmas 2022. The roasts were too big for
 - The meat will shrink.
 - Without a crock pot you could slow cook it in a regular pot for a long time. Mommy doesn't recommend it, but she made do this way in Cambridge when Rod was hurt.
 - Consider an Instant Pot to sear and cook everything in one pot.
+
+## Gallery

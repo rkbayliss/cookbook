@@ -35,3 +35,5 @@ Ray likes using his "George Foreman" grill to cook hamburgers and steaks marinat
 ## Notes
 
 - Again, letting the steaks get to room temperature is like "pre-cooking" them from 32 degrees Fahrenheit to 80 degrees Fahrenheit. Cook for less time if they start at room temperature.
+
+## Gallery

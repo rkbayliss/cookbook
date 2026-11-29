@@ -36,3 +36,5 @@ This was one of the staples that Mom brought to potlucks.
 ## Notes
 
 - I've only cooked this once. Mona said that Mom called this a "Spinach souffle". It is easy to eat more than one serving since it is so light.
+
+## Gallery

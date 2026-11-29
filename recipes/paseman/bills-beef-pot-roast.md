@@ -45,3 +45,5 @@ This is another "Cook on Sunday, serve all week recipes" that I got from "Joy of
 ## Notes
 
 - We often served this with rice, though it can also be served with pasta or potatoes. Also, I usually use a real good Merlot for the wine. Do -not- use the strained vegetables for anything. They will give you gas.
+
+## Gallery

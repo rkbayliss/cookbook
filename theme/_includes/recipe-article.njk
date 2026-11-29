@@ -94,7 +94,7 @@
         {%- if g.caption or g.text %}<figcaption>{% if g.caption %}<span class="gallery-caption">{{ g.caption }}</span>{% endif %}{{ g.text | safe }}</figcaption>{% endif %}
       </figure>
       {%- else %}
-      <div class="gallery-note">{{ g.text | safe }}</div>
+      <div class="gallery-note{% if g.long %} is-long{% endif %}">{{ g.text | safe }}</div>
       {%- endif %}
       {%- endfor %}
     </div>

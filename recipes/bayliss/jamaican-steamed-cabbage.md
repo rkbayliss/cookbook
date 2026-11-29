@@ -54,3 +54,5 @@ If you are looking for a side dish that's simple yet relatively easy to make. Th
 - You can add dried/loose thyme instead of using sprigs of thyme or even use both.
 - Allow the cabbage to truly steam, don't rush it! 15 minutes is well worth the wait
 - DO NOT use leafy cabbage i.e. savoy, bok choy. This type of cabbage will wilt and become soggy/mushy as it cooks. Jamaican steamed cabbage is firm in texture
+
+## Gallery

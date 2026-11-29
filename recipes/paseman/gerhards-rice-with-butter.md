@@ -26,3 +26,5 @@ When I was growing up, we did not use "rice cookers". Instead we cooked rice on 
 
 1. Cook the rice
 2. Cover with Butter
+
+## Gallery

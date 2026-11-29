@@ -42,3 +42,5 @@ photos: []
 9. Stir in cheese and green onions. When cheese is melted and the soup is hot, check seasonings.
 10. Add salt and paper as needed
 11. Ladle into hollowed out boules and serve immediately
+
+## Gallery

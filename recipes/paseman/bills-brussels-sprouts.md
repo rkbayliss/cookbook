@@ -36,3 +36,5 @@ My enthusiasm for Brussels Sprouts was not shared by Marguerite or the kids unti
 ## Notes
 
 - Ina Garten puts the Brussels spouts in whole. Cutting them increases the crispy part and decreases cooking time. Katherine likes these, but then again, she has always had a pretty mature palate. When we were in a Caribbean cruise in 1997, she would suck on whole lemon slices. The waiters were amused by this and made sure she had a dish of slices for each meal.
+
+## Gallery

@@ -18,3 +18,5 @@ photos: []
 ## Preparation
 
 ## Notes
+
+## Gallery

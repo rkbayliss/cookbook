@@ -36,3 +36,5 @@ This is one of 3 types of cookie Mom (Waltraud Paseman) would make around Christ
 ## Notes
 
 - Photos in the 2012 book: Picture 068.jpg
+
+## Gallery

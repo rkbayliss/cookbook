@@ -28,3 +28,5 @@ photos: []
 ## Preparation
 
 1. TO BE DETERMINED
+
+## Gallery

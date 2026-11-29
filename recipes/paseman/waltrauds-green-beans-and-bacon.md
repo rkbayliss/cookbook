@@ -34,3 +34,5 @@ I have loved these for as long as I can remember. My favorite way to eat them is
 
 - We used to eat this quite a bit when I was young. Now it is prepared mostly on holidays. A common mistake is to turn the heat too high. This will burn the bacon and bottom layer of beans and onions.
 - Photos in the 2012 book: IMG_4784.JPG
+
+## Gallery

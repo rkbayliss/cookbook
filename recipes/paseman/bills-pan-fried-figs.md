@@ -25,3 +25,5 @@ I invented this two ingredient recipe in the summer of 2011. My father's mother 
 ## Preparation
 
 1. Cut the stems off the figs and slice them in half. Heat a skillet to medium high with a table spoon of olive oil in the one spot. After the oil becomes hot, plop a fig down in the oil and slide it to one side. Continue until all figs have some oil underneath and are sizzling. Cook until tender.
+
+## Gallery

@@ -251,7 +251,11 @@ figcaption { text-align: center; font-style: italic; color: var(--ink-soft); fon
 .recipe-gallery figcaption { text-align: left; font-style: normal; color: var(--ink-soft); margin-top: 0.45rem; font-size: 0.95em; }
 .recipe-gallery figcaption p { margin: 0.2rem 0 0; text-wrap: pretty; }
 .gallery-caption { display: block; font-style: italic; color: var(--ink-faint); font-size: 0.92em; }
-.gallery-note { padding: 1rem 1.15rem; border: 1px solid var(--rule); background: color-mix(in srgb, var(--rule) 12%, var(--paper)); font-style: italic; color: var(--ink-soft); }
+.gallery-note { padding: 1rem 1.15rem; border: 1px solid var(--rule); background: color-mix(in srgb, var(--rule) 12%, var(--paper)); font-style: italic; color: var(--ink-soft); font-size: 0.92em; }
+.gallery-note.is-long { font-size: 0.86em; }
+.gallery-note.clamped p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; line-clamp: 7; overflow: hidden; }
+.gallery-note.clamped p ~ p { display: none; }
+.gallery-more { font: inherit; font-style: normal; font-variant-caps: all-small-caps; letter-spacing: 0.08em; color: var(--accent, #7a2e22); background: none; border: 0; padding: 0; margin-top: 0.5rem; cursor: pointer; }
 .gallery-note p { margin: 0 0 0.6em; text-wrap: pretty; }
 .gallery-note > :last-child { margin-bottom: 0; }
 .recipe-story img, .recipe-method img, .recipe-notes img { margin: 1rem auto; border-radius: 2px; }
@@ -484,5 +488,7 @@ a.zoom { display: block; cursor: zoom-in; }
   .recipe-method ol > li::after { content: ""; display: table; clear: both; }
   .recipe-gallery { columns: 3; column-gap: 0.25in; }
   .recipe-gallery-section { max-width: none; }
+  .gallery-note.clamped p { display: block; -webkit-line-clamp: none; line-clamp: none; overflow: visible; }
+  .gallery-more { display: none; }
   .zoom-hint { display: none; }
 }

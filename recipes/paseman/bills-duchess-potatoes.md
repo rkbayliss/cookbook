@@ -33,3 +33,5 @@ I have used this recipe for mashed potatoes since I was in College. I originally
 ## Notes
 
 - I usually use a lot more butter than the recipe calls for. Also, keep in mind that the eggs are RAW. So I put them in as soon as the potatoes are roughly mashed in order to slightly cook them.
+
+## Gallery

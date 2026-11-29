@@ -47,3 +47,5 @@ Marguerite cooks this in a two or three tiered "Steamer". She also buys live fis
 
 - You can substitute similar fresh fish like bass or trout for catfish. Whole fish looks better on the serving plate. Sometimes, when the fish is bigger, Marguerite likes to have the fish filleted, and the rest of the fish chopped up into pieces. The other pieces can be steamed in a different tier of the steamer or boiled in soup.
 - Photos in the 2012 book: IMG_290c
+
+## Gallery

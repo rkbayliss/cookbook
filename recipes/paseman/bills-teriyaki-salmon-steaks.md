@@ -38,3 +38,5 @@ This is a very simple recipe which I use whenever there is a lot of salmon in th
 
 - Sabrina and I once bought one wild and one farm raised salmon steak. We then broiled each three different ways: Teriyaki style, brushed with olive oil and some fancy concoction. Our conclusion was that farm raised tasted best Teriyaki style and wild salmon tasted best when we did as little as possible (olive oil).
 - Photos in the 2012 book: Picture 213 2007 11 19.jpg
+
+## Gallery

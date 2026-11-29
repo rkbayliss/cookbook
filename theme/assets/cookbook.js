@@ -4,6 +4,15 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const base = document.querySelector('link[rel="stylesheet"]').getAttribute("href").replace(/assets\/cookbook\.css$/, "");
 
+  // ---- Gallery: long text cards show their first lines, with "Read more"
+  $$(".gallery-note.is-long").forEach((note) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "gallery-more";
+    const set = (open) => { note.classList.toggle("clamped", !open); b.textContent = open ? "Show less" : "Read more"; b.setAttribute("aria-expanded", open); };
+    b.addEventListener("click", () => set(note.classList.contains("clamped")));
+    note.append(b); set(false);
+  });
+
   // ---- Printing
   $$('[data-action="print"]').forEach((b) => b.addEventListener("click", () => window.print()));
 

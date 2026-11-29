@@ -35,3 +35,5 @@ photos: []
 5. Cover the sliders with foil and bake for 15 minutes
 6. Remove the foil and continue to bake for an additional 10 minutes or until the rolls are a toasted brown.
 7. Cut the sliders and remove from the baking pan.
+
+## Gallery

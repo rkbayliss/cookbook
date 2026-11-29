@@ -49,3 +49,5 @@ I worked for Rami in the early 1980's at Daisy Systems, my first job in Californ
 ## Notes
 
 - Photos in the 2012 book: IMG_0261.JPG
+
+## Gallery

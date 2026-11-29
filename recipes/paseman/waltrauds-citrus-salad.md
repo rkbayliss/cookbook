@@ -34,3 +34,5 @@ Waltroud is my Grandma. I never made this as the recipe describes, we usually ju
 ## Notes
 
 - The citrus needs to be good quality. I prefer fresh Texas Oranges and Ruby Red Grapefruits if possible. It is better to have a small quantity of well prepared fruit than to "make up" the volume with poorly prepared fruit, since the bitterness will permeate the dish. IMG4753
+
+## Gallery

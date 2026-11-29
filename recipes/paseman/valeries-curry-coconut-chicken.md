@@ -46,3 +46,5 @@ I first met Valerie when she left Paris and was making a trip through America wi
 ## Notes
 
 - Valerie is not a fan of exact measurements, and enjoys the fact that the food tastes a little different every time. Very French. The picture shows her in 2009 with one of her necklace designs.
+
+## Gallery

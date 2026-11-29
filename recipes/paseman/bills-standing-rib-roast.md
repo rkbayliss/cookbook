@@ -38,3 +38,5 @@ Ray really liked the Rib Roasts I'd cook in the rotisserie. Generally I'd cook t
 
 - In addition, I would rub with garlic, and generally use a boneless roast. The nice thing about Bone-in roast is that it suspends the meat above the bottom of the pan. I think the reason Ray likes this so much is that a rib roast is just a set of rib eye steaks that have not been separated yet. http://www.hulu.com/watch/179500/ barefoot-contessa-rib-roast
 - Photos in the 2012 book: IMG_9458a.JPG
+
+## Gallery

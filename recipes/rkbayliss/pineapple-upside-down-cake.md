@@ -48,3 +48,5 @@ We ask that you separate the eggs for this upside down cake. You will beat the y
 - **Storing:** You can refrigerate the leftover cake for up to 3 days. Freeze it, wrapped well in foil, for up to 1 month. Thaw it overnight in the fridge. You can rewarm slices in the microwave for about 10 seconds.
 - **Leftover pineapple:** Beyond enjoying juicy pineapple in fruit salads or alone, you can also broil slices or sear slices in a pan with some butter. Serve warm with a little whipped cream or ice cream.
 - Recipe adapted and inspired from Alice Medrich's "Sinfully Easy Delicious Desserts".
+
+## Gallery

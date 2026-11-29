@@ -32,3 +32,5 @@ Here is a picture of Mom and Mona, Mom's next door neighbor. The picture was tak
 
 - I have also taken the mixture, added a cup of OJ and some Orange zest, heated it under medium heat on the stove until the cranberries pop (7-10 minutes), then cooled, added 1/2 cup walnuts and served.
 - Photos in the 2012 book: mom00000017.jpg
+
+## Gallery

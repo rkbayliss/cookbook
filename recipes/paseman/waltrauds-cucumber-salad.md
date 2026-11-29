@@ -27,3 +27,5 @@ Mom used to make this pretty regularly, and I made it just recently for 2010 New
 1. Mix the sugar and vinegar, stirring the mixture until the sugar is dissolved.
 2. Peel and finely slice the cucumbers. (I use the mandolin part of Mom's old grater. You can also use a knife).
 3. Toss and let chill in the refrigerator for an hour.
+
+## Gallery

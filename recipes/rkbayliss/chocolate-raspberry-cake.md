@@ -18,3 +18,5 @@ photos: [chocolate-raspberry-cake_katherine-with-the-cake.jpg]
 ## Preparation
 
 ## Notes
+
+## Gallery

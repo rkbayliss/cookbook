@@ -41,3 +41,5 @@ No matter how hard I try, my stir fried vegetables are never as good as my moms.
 ## Notes
 
 - Photos in the 2012 book: DSCN7145.JPG
+
+## Gallery

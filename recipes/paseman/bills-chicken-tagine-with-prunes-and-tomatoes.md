@@ -50,3 +50,5 @@ Sabrina bought me a Tangine for Christmas in 2007 after I told her how much I li
 
 - In a pinch, use fresh lemon peel and/or substitute dried apricots or cherries for the prunes. Sometimes I add a tsp of coriander (cilantro) along with the cumin and tumeric.
 - Photos in the 2012 book: IMG_2696a
+
+## Gallery

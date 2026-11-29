@@ -34,3 +34,5 @@ photos: []
 ## Notes
 
 - This makes a very good soup, however if you would rather leave out the stock: Slice and serve immediately surrounded by the beets and the drained vegetables from the stock. Garnish with the Parsley. (I usually leave out the Beets).
+
+## Gallery
