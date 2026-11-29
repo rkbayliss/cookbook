@@ -9,6 +9,9 @@ How we made this cookbook, for anyone who wants to make one for their own family
 Each "## " heading is a section; an empty section isn't shown. Replace the lorem ipsum.
 -->
 
+## AI disclaimer
+We did use claude to generate this website and to write this page! But the recipes and notes are all real notes from our friends and family. 
+
 ## Why we made it
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu feugiat libero. Duis ut imperdiet dolor. Mauris vel felis sed orci vulputate auctor.
